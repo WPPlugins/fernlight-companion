@@ -1,0 +1,29 @@
+.fern-ai-wrap { max-width: 1080px; }
+
+.fern-ai-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; margin:18px 0; }
+
+.fern-ai-card { background:#fff; border:1px solid #dcdcde; border-radius:6px; padding:18px 20px; }
+
+.fern-ai-card h2, .fern-ai-card h3 { margin-top:0; }
+
+.fern-ai-muted { color:#646970; }
+
+.fern-ai-pill { display:inline-flex; align-items:center; gap:6px; padding:3px 9px; border-radius:999px; font-size:12px; font-weight:600; }
+
+.fern-ai-green { background:#edfaef; color:#1a7940; }
+
+.fern-ai-yellow { background:#fcf9e8; color:#8a6400; }
+
+.fern-ai-red { background:#fce8e8; color:#8a1a1a; }
+
+.fern-ai-blue { background:#eaf3fb; color:#1a5276; }
+
+.fern-ai-list { margin-left:18px; list-style:disc; }
+
+.fern-ai-textarea { width:100%; min-height:160px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; }
+
+.fern-ai-table { width:100%; border-collapse:collapse; }
+
+.fern-ai-table th, .fern-ai-table td { text-align:left; padding:8px 10px; border-bottom:1px solid #f0f0f1; vertical-align:top; }
+
+.fern-ai-table th { background:#f6f7f7; font-weight:600; }

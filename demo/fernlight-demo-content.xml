@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- This is a WordPress eXtended RSS file generated as a Fernlight demo-content export. -->
+<!-- It will work with the WordPress Importer plugin: Tools > Import > WordPress. -->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>Fernlight Demo</title>
+	<link>https://example.com</link>
+	<description>A calm editorial block theme — demo content</description>
+	<pubDate>Mon, 22 Jun 2026 09:00:00 +0000</pubDate>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://example.com</wp:base_site_url>
+	<wp:base_blog_url>https://example.com</wp:base_blog_url>
+
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[fernlight]]></wp:author_login>
+		<wp:author_email><![CDATA[author@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[The Fernlight Editor]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[]]></wp:author_last_name>
+	</wp:author>
+
+	<wp:category>
+		<wp:term_id>2303</wp:term_id>
+		<wp:category_nicename><![CDATA[slow-living]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Slow living]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>3861</wp:term_id>
+		<wp:category_nicename><![CDATA[the-craft]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[The craft]]></wp:cat_name>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>7958</wp:term_id>
+		<wp:category_nicename><![CDATA[field-notes]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[Field notes]]></wp:cat_name>
+	</wp:category>
+
+	<generator>https://wordpress.org/?v=6.7</generator>
+	<item>
+		<title>Home</title>
+		<link>https://example.com/home/</link>
+		<pubDate>Mon, 22 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fernlight]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?page_id=101</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:cover {"overlayColor":"invert","dimRatio":100,"minHeight":72,"minHeightUnit":"vh","contentPosition":"center center","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|2xl","bottom":"var:preset|spacing|2xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"templateLock":"contentOnly","layout":{"type":"constrained","contentSize":"720px"}} -->
+<div class="wp-block-cover alignfull" style="padding-top:var(--wp--preset--spacing--2xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--2xl);padding-left:var(--wp--preset--spacing--l);min-height:72vh"><span aria-hidden="true" class="wp-block-cover__background has-invert-background-color has-background-dim-100 has-background-dim"></span><div class="wp-block-cover__inner-container">
+<!-- wp:paragraph {"align":"center","textColor":"accent","fontSize":"small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.12em"}}} -->
+<p class="has-text-align-center has-accent-color has-text-color has-small-font-size" style="text-transform:uppercase;letter-spacing:0.12em">A quieter way to publish</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"textAlign":"center","level":1,"textColor":"on-invert","fontSize":"h1"} -->
+<h1 class="wp-block-heading has-text-align-center has-on-invert-color has-text-color has-h-1-font-size">Stories with room to breathe.</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","textColor":"on-invert","fontSize":"medium"} -->
+<p class="has-text-align-center has-on-invert-color has-text-color has-medium-font-size">Essays and field notes on slow living, the craft of writing, and paying closer attention — published when they are ready, never on a schedule.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"on-invert","textColor":"invert"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-invert-color has-on-invert-background-color has-text-color has-background wp-element-button" href="/start-here/">Start reading</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div></div>
+<!-- /wp:cover -->
+
+<!-- wp:group {"align":"full","backgroundColor":"surface","style":{"spacing":{"padding":{"top":"var:preset|spacing|2xl","bottom":"var:preset|spacing|2xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-surface-background-color has-background" style="padding-top:var(--wp--preset--spacing--2xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--2xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:paragraph {"fontSize":"small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.12em"}}} -->
+<p class="has-small-font-size" style="text-transform:uppercase;letter-spacing:0.12em">Featured</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:query {"queryId":0,"query":{"perPage":1,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false,"sticky":""},"layout":{"type":"default"}} -->
+<div class="wp-block-query"><!-- wp:post-template -->
+<!-- wp:columns {"verticalAlignment":"center","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|l","left":"var:preset|spacing|xl"}}}} -->
+<div class="wp-block-columns are-vertically-aligned-center"><!-- wp:column {"verticalAlignment":"center","width":"58%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:58%"><!-- wp:post-featured-image {"isLink":true,"style":{"border":{"radius":"6px"}}} /--></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"verticalAlignment":"center","width":"42%"} -->
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:42%"><!-- wp:post-title {"level":2,"isLink":true,"fontSize":"h2"} /-->
+
+<!-- wp:post-excerpt {"moreText":"","excerptLength":40} /-->
+
+<!-- wp:read-more {"content":"Continue reading","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.08em"}},"fontSize":"small"} /--></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+<!-- /wp:post-template --></div>
+<!-- /wp:query -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|2xl","bottom":"var:preset|spacing|2xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"},"blockGap":"var:preset|spacing|l"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--2xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--2xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:heading {"textAlign":"center","level":2,"fontSize":"h2"} -->
+<h2 class="wp-block-heading has-text-align-center has-h-2-font-size">Browse by topic</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|l","left":"var:preset|spacing|l"}}}} -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"backgroundColor":"surface","style":{"border":{"radius":"6px"},"spacing":{"padding":{"top":"var:preset|spacing|l","bottom":"var:preset|spacing|l","left":"var:preset|spacing|m","right":"var:preset|spacing|m"}}},"templateLock":"contentOnly","layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-surface-background-color has-background" style="border-radius:6px;padding-top:var(--wp--preset--spacing--l);padding-right:var(--wp--preset--spacing--m);padding-bottom:var(--wp--preset--spacing--l);padding-left:var(--wp--preset--spacing--m)"><!-- wp:heading {"level":3,"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-h-3-font-size">Slow living</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Essays on doing less, with more attention.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"fontSize":"small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.08em"}}} -->
+<p class="has-small-font-size" style="text-transform:uppercase;letter-spacing:0.08em"><a href="#">Read more</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"backgroundColor":"surface-2","style":{"border":{"radius":"6px"},"spacing":{"padding":{"top":"var:preset|spacing|l","bottom":"var:preset|spacing|l","left":"var:preset|spacing|m","right":"var:preset|spacing|m"}}},"templateLock":"contentOnly","layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-surface-2-background-color has-background" style="border-radius:6px;padding-top:var(--wp--preset--spacing--l);padding-right:var(--wp--preset--spacing--m);padding-bottom:var(--wp--preset--spacing--l);padding-left:var(--wp--preset--spacing--m)"><!-- wp:heading {"level":3,"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-h-3-font-size">The craft</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Notes on writing, editing, and the daily practice.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"fontSize":"small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.08em"}}} -->
+<p class="has-small-font-size" style="text-transform:uppercase;letter-spacing:0.08em"><a href="#">Read more</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"backgroundColor":"surface","style":{"border":{"radius":"6px"},"spacing":{"padding":{"top":"var:preset|spacing|l","bottom":"var:preset|spacing|l","left":"var:preset|spacing|m","right":"var:preset|spacing|m"}}},"templateLock":"contentOnly","layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-surface-background-color has-background" style="border-radius:6px;padding-top:var(--wp--preset--spacing--l);padding-right:var(--wp--preset--spacing--m);padding-bottom:var(--wp--preset--spacing--l);padding-left:var(--wp--preset--spacing--m)"><!-- wp:heading {"level":3,"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-h-3-font-size">Field notes</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Short dispatches from a slower season.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"fontSize":"small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.08em"}}} -->
+<p class="has-small-font-size" style="text-transform:uppercase;letter-spacing:0.08em"><a href="#">Read more</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|2xl","bottom":"var:preset|spacing|2xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--2xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--2xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:group {"backgroundColor":"invert","style":{"border":{"radius":"8px"},"spacing":{"padding":{"top":"var:preset|spacing|xl","bottom":"var:preset|spacing|xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"templateLock":"contentOnly","layout":{"type":"constrained","contentSize":"620px"}} -->
+<div class="wp-block-group has-invert-background-color has-background" style="border-radius:8px;padding-top:var(--wp--preset--spacing--xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:heading {"textAlign":"center","level":2,"textColor":"on-invert","fontSize":"h2"} -->
+<h2 class="wp-block-heading has-text-align-center has-on-invert-color has-text-color has-h-2-font-size">A letter, now and then.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","textColor":"on-invert","fontSize":"medium"} -->
+<p class="has-text-align-center has-on-invert-color has-text-color has-medium-font-size">New essays in your inbox when they are ready — no schedule, no noise. Unsubscribe any time.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"on-invert","textColor":"invert"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-invert-color has-on-invert-background-color has-text-color has-background wp-element-button">Subscribe</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-22 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-22 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-22 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-22 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[home]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title>Start here</title>
+		<link>https://example.com/start-here/</link>
+		<pubDate>Mon, 22 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fernlight]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?page_id=102</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:group {"tagName":"section","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|2xl","bottom":"var:preset|spacing|xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"layout":{"type":"constrained","contentSize":"720px"}} -->
+<section class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--2xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:paragraph {"align":"center","fontSize":"small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.12em"}}} -->
+<p class="has-text-align-center has-small-font-size" style="text-transform:uppercase;letter-spacing:0.12em">Start here</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"textAlign":"center","level":1,"fontSize":"h1"} -->
+<h1 class="wp-block-heading has-text-align-center has-h-1-font-size">New here? Welcome.</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"align":"center","fontSize":"medium"} -->
+<p class="has-text-align-center has-medium-font-size">This is a journal about slow living and the craft of writing. If you only have a few minutes, the pieces below are the best place to begin.</p>
+<!-- /wp:paragraph -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","backgroundColor":"surface","style":{"spacing":{"padding":{"top":"var:preset|spacing|xl","bottom":"var:preset|spacing|xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"},"blockGap":"var:preset|spacing|l"}},"layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull has-surface-background-color has-background" style="padding-top:var(--wp--preset--spacing--xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:heading {"textAlign":"center","level":2,"fontSize":"h2"} -->
+<h2 class="wp-block-heading has-text-align-center has-h-2-font-size">What you will find</h2>
+<!-- /wp:heading -->
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|l","left":"var:preset|spacing|l"}}}} -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3,"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-h-3-font-size">Essays</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Longer pieces on living deliberately, published when they are ready.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3,"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-h-3-font-size">Notes</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Shorter dispatches and small experiments between the essays.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3,"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-h-3-font-size">The letter</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Subscribe to get new writing by email, now and then.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|xl","bottom":"var:preset|spacing|xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:heading {"textAlign":"center","level":2,"fontSize":"h2"} -->
+<h2 class="wp-block-heading has-text-align-center has-h-2-font-size">Recent writing</h2>
+<!-- /wp:heading -->
+<!-- wp:query {"queryId":0,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false},"layout":{"type":"default"}} -->
+<div class="wp-block-query"><!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:post-featured-image {"isLink":true,"style":{"border":{"radius":"6px"}}} /-->
+<!-- wp:post-title {"level":3,"isLink":true,"fontSize":"h3"} /-->
+<!-- wp:post-date {"fontSize":"small"} /-->
+<!-- /wp:post-template --></div>
+<!-- /wp:query -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|2xl","bottom":"var:preset|spacing|2xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--2xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--2xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:group {"backgroundColor":"invert","style":{"border":{"radius":"8px"},"spacing":{"padding":{"top":"var:preset|spacing|xl","bottom":"var:preset|spacing|xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"templateLock":"contentOnly","layout":{"type":"constrained","contentSize":"620px"}} -->
+<div class="wp-block-group has-invert-background-color has-background" style="border-radius:8px;padding-top:var(--wp--preset--spacing--xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:heading {"textAlign":"center","level":2,"textColor":"on-invert","fontSize":"h2"} -->
+<h2 class="wp-block-heading has-text-align-center has-on-invert-color has-text-color has-h-2-font-size">A letter, now and then.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","textColor":"on-invert","fontSize":"medium"} -->
+<p class="has-text-align-center has-on-invert-color has-text-color has-medium-font-size">New essays in your inbox when they are ready — no schedule, no noise. Unsubscribe any time.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"on-invert","textColor":"invert"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-invert-color has-on-invert-background-color has-text-color has-background wp-element-button">Subscribe</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-22 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-22 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-22 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-22 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[start-here]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title>About</title>
+		<link>https://example.com/about/</link>
+		<pubDate>Mon, 22 Jun 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fernlight]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?page_id=103</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:media-text {"align":"full","mediaType":"image","mediaWidth":42,"verticalAlignment":"center","style":{"spacing":{"padding":{"top":"var:preset|spacing|xl","bottom":"var:preset|spacing|xl"}}},"backgroundColor":"surface"} -->
+<div class="wp-block-media-text alignfull is-stacked-on-mobile is-vertically-aligned-center has-surface-background-color has-background" style="padding-top:var(--wp--preset--spacing--xl);padding-bottom:var(--wp--preset--spacing--xl);grid-template-columns:42% auto"><figure class="wp-block-media-text__media"><!-- wp:image {"sizeSlug":"large","style":{"border":{"radius":"6px"}}} -->
+<figure class="wp-block-image size-large has-custom-border"><img alt="" style="border-radius:6px"/></figure>
+<!-- /wp:image --></figure><div class="wp-block-media-text__content"><!-- wp:group {"templateLock":"contentOnly","style":{"spacing":{"padding":{"left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-left:var(--wp--preset--spacing--l);padding-right:var(--wp--preset--spacing--l)"><!-- wp:paragraph {"fontSize":"small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.12em"}}} -->
+<p class="has-small-font-size" style="text-transform:uppercase;letter-spacing:0.12em">About</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2,"fontSize":"h2"} -->
+<h2 class="wp-block-heading has-h-2-font-size">Hello, I write here.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>I am a writer drawn to the quiet end of things — slow mornings, long walks, and the kind of attention that only shows up when you stop hurrying. This is where I think out loud about living and working a little more deliberately.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"large","style":{"typography":{"fontStyle":"italic","fontWeight":"500"}},"fontFamily":"cormorant"} -->
+<p class="has-cormorant-font-family has-large-font-size" style="font-style:italic;font-weight:500">— Your name</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div></div>
+<!-- /wp:media-text -->
+
+<!-- wp:group {"tagName":"section","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|xl","bottom":"var:preset|spacing|xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"layout":{"type":"constrained","contentSize":"720px"}} -->
+<section class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:heading {"level":2,"fontSize":"h2"} -->
+<h2 class="wp-block-heading has-h-2-font-size">Why this site exists</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>So much of the web is built to be skimmed. This is a small attempt at the opposite: a place for writing that rewards a reader who slows down. If you keep returning to questions about how to live and work with more care, you will probably feel at home here.</p>
+<!-- /wp:paragraph -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","backgroundColor":"surface","style":{"spacing":{"padding":{"top":"var:preset|spacing|xl","bottom":"var:preset|spacing|xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"},"blockGap":"var:preset|spacing|l"}},"layout":{"type":"constrained"}} -->
+<section class="wp-block-group alignfull has-surface-background-color has-background" style="padding-top:var(--wp--preset--spacing--xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:heading {"textAlign":"center","level":2,"fontSize":"h2"} -->
+<h2 class="wp-block-heading has-text-align-center has-h-2-font-size">What I value</h2>
+<!-- /wp:heading -->
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|l","left":"var:preset|spacing|l"}}}} -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3,"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-h-3-font-size">Attention</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Noticing the small things before they pass. Most of the good material is hiding in plain sight.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3,"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-h-3-font-size">Craft</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Sentences that earn their place. I would rather publish less and mean more of it.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":3,"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-h-3-font-size">Honesty</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">Writing about the doubts as well as the wins. No performance, no hustle.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns -->
+</section>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|2xl","bottom":"var:preset|spacing|2xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="padding-top:var(--wp--preset--spacing--2xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--2xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:group {"backgroundColor":"invert","style":{"border":{"radius":"8px"},"spacing":{"padding":{"top":"var:preset|spacing|xl","bottom":"var:preset|spacing|xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"templateLock":"contentOnly","layout":{"type":"constrained","contentSize":"620px"}} -->
+<div class="wp-block-group has-invert-background-color has-background" style="border-radius:8px;padding-top:var(--wp--preset--spacing--xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:heading {"textAlign":"center","level":2,"textColor":"on-invert","fontSize":"h2"} -->
+<h2 class="wp-block-heading has-text-align-center has-on-invert-color has-text-color has-h-2-font-size">A letter, now and then.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","textColor":"on-invert","fontSize":"medium"} -->
+<p class="has-text-align-center has-on-invert-color has-text-color has-medium-font-size">New essays in your inbox when they are ready — no schedule, no noise. Unsubscribe any time.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"on-invert","textColor":"invert"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-invert-color has-on-invert-background-color has-text-color has-background wp-element-button">Subscribe</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-22 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-22 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-22 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-22 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+	<item>
+		<title>The case for doing less</title>
+		<link>https://example.com/the-case-for-doing-less/</link>
+		<pubDate>2026-06-20 09:00:00</pubDate>
+		<dc:creator><![CDATA[fernlight]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=201</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"large","style":{"typography":{"lineHeight":"1.5","fontStyle":"italic","fontWeight":"400"}},"fontFamily":"cormorant"} -->
+<p class="has-cormorant-font-family has-large-font-size" style="font-style:italic;font-weight:400;line-height:1.5">For years I treated a full calendar as proof that my life was working. It took an unusually empty week to notice how much I had been mistaking motion for meaning.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"backgroundColor":"surface","style":{"border":{"radius":"6px"},"spacing":{"padding":{"top":"var:preset|spacing|m","bottom":"var:preset|spacing|m","left":"var:preset|spacing|m","right":"var:preset|spacing|m"}}},"templateLock":"contentOnly","layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-surface-background-color has-background" style="border-radius:6px;padding-top:var(--wp--preset--spacing--m);padding-right:var(--wp--preset--spacing--m);padding-bottom:var(--wp--preset--spacing--m);padding-left:var(--wp--preset--spacing--m)">
+<!-- wp:paragraph {"fontSize":"small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.1em","fontWeight":"600"}}} -->
+<p class="has-small-font-size" style="text-transform:uppercase;letter-spacing:0.1em;font-weight:600">In this piece</p>
+<!-- /wp:paragraph -->
+<!-- wp:list {"style":{"spacing":{"blockGap":"var:preset|spacing|2xs"}}} -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li><a href="#the-myth-of-busy">The myth of busy</a></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><a href="#what-the-empty-week-taught-me">What the empty week taught me</a></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li><a href="#a-smaller-on-purpose-life">A smaller, on-purpose life</a></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph -->
+<p>There was nothing dramatic about the week it changed. A project wrapped early, two meetings cancelled, and a trip fell through. Suddenly the days in front of me were mostly blank — and my first instinct was a small panic.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"the-myth-of-busy","fontSize":"h2"} -->
+<h2 class="wp-block-heading has-h-2-font-size" id="the-myth-of-busy">The myth of busy</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Busyness had become my default answer to the question of how I was doing. &#8220;Slammed,&#8221; I would say, almost proudly. It signalled that I was needed, that things were happening. What it actually measured was how little space I had left to think.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The trouble with that signal is that it never points down. There is always one more thing that could fill the gap, and the gap is exactly where the interesting work tends to live.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"align":"full","sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image alignfull size-full"><img alt="A still, sunlit room with a single chair"/><figcaption class="wp-element-caption">A morning with nothing scheduled — the most productive hour of my week, it turned out.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading {"anchor":"what-the-empty-week-taught-me","fontSize":"h2"} -->
+<h2 class="wp-block-heading has-h-2-font-size" id="what-the-empty-week-taught-me">What the empty week taught me</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>By the third unhurried morning, something loosened. I read for an hour without reaching for my phone. I went for a walk with no destination and came back with the shape of an idea I had been circling for months.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"align":"full","backgroundColor":"surface","style":{"spacing":{"padding":{"top":"var:preset|spacing|2xl","bottom":"var:preset|spacing|2xl","left":"var:preset|spacing|l","right":"var:preset|spacing|l"}}},"templateLock":"contentOnly","layout":{"type":"constrained","contentSize":"800px"}} -->
+<div class="wp-block-group alignfull has-surface-background-color has-background" style="padding-top:var(--wp--preset--spacing--2xl);padding-right:var(--wp--preset--spacing--l);padding-bottom:var(--wp--preset--spacing--2xl);padding-left:var(--wp--preset--spacing--l)">
+<!-- wp:heading {"textAlign":"center","level":2,"style":{"typography":{"fontStyle":"italic","fontWeight":"500","lineHeight":"1.25"}},"fontFamily":"cormorant","fontSize":"h1"} -->
+<h2 class="wp-block-heading has-text-align-center has-cormorant-font-family has-h-1-font-size" style="font-style:italic;font-weight:500;line-height:1.25">&#8220;A full calendar is not the same as a full life — and the two are easy to confuse.&#8221;</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"align":"center","fontSize":"small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.1em"}}} -->
+<p class="has-text-align-center has-small-font-size" style="text-transform:uppercase;letter-spacing:0.1em">From the essay</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph -->
+<p>None of it would have shown up on a productivity dashboard. And yet it was the most useful week I had had in a long time — precisely because I had stopped trying to make it useful.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"anchor":"a-smaller-on-purpose-life","fontSize":"h2"} -->
+<h2 class="wp-block-heading has-h-2-font-size" id="a-smaller-on-purpose-life">A smaller, on-purpose life</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>I am not arguing for empty calendars as a permanent state; bills exist, and so do deadlines. But I have started protecting a little blankness on purpose — an afternoon, a morning, a single unbooked day — and treating it as essential rather than leftover.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The aim is not to do nothing. It is to leave enough room that the things worth doing have somewhere to land.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"backgroundColor":"surface","style":{"border":{"radius":"6px"},"spacing":{"padding":{"top":"var:preset|spacing|m","bottom":"var:preset|spacing|m","left":"var:preset|spacing|m","right":"var:preset|spacing|m"}}},"templateLock":"contentOnly","layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-surface-background-color has-background" style="border-radius:6px;padding-top:var(--wp--preset--spacing--m);padding-right:var(--wp--preset--spacing--m);padding-bottom:var(--wp--preset--spacing--m);padding-left:var(--wp--preset--spacing--m)">
+<!-- wp:paragraph {"fontSize":"small","style":{"typography":{"textTransform":"uppercase","letterSpacing":"0.1em"}}} -->
+<p class="has-small-font-size" style="text-transform:uppercase;letter-spacing:0.1em">Keep reading</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3,"fontSize":"h3"} -->
+<h3 class="wp-block-heading has-h-3-font-size"><a href="#">A small ritual for the morning</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"fontSize":"small"} -->
+<p class="has-small-font-size">If an empty week sounds impossible, start with twenty quiet minutes. Here is the one I keep.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[For years I treated a full calendar as proof that my life was working. An unusually empty week changed my mind.]]></excerpt:encoded>
+		<wp:post_id>201</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-20 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-20 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-20 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-20 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[the-case-for-doing-less]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="slow-living"><![CDATA[Slow living]]></category>
+	</item>
+	<item>
+		<title>A small ritual for the morning</title>
+		<link>https://example.com/a-small-ritual-for-the-morning/</link>
+		<pubDate>2026-06-17 08:00:00</pubDate>
+		<dc:creator><![CDATA[fernlight]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=202</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"large","style":{"typography":{"lineHeight":"1.5","fontStyle":"italic","fontWeight":"400"}},"fontFamily":"cormorant"} -->
+<p class="has-cormorant-font-family has-large-font-size" style="font-style:italic;font-weight:400;line-height:1.5">A small, repeatable ritual does more for a morning than any amount of willpower. Here is the one I keep when everything else falls apart.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It is almost embarrassingly simple: coffee, a notebook, and twenty minutes before the day can make any demands. No screens, no inbox, no plan beyond sitting with whatever is on my mind.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Most mornings nothing profound happens. But on the ones that count, the page catches an idea I would otherwise have hurried past — and that is reason enough to protect the ritual.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A small, repeatable ritual does more for a morning than any amount of willpower.]]></excerpt:encoded>
+		<wp:post_id>202</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-17 08:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-17 08:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-17 08:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-17 08:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[a-small-ritual-for-the-morning]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="the-craft"><![CDATA[The craft]]></category>
+	</item>
+	<item>
+		<title>Notes from a slow week</title>
+		<link>https://example.com/notes-from-a-slow-week/</link>
+		<pubDate>2026-06-13 17:00:00</pubDate>
+		<dc:creator><![CDATA[fernlight]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=203</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph {"fontSize":"large","style":{"typography":{"lineHeight":"1.5","fontStyle":"italic","fontWeight":"400"}},"fontFamily":"cormorant"} -->
+<p class="has-cormorant-font-family has-large-font-size" style="font-style:italic;font-weight:400;line-height:1.5">A few things I noticed this week, written down before they slipped away.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The light comes back into the kitchen around four in the afternoon now. I keep stopping to watch it move across the table, which feels like a small reward for paying attention.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>I read less news and more of one long book, and felt steadier for it. A fair trade, I think.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A few things I noticed this week, written down before they slipped away.]]></excerpt:encoded>
+		<wp:post_id>203</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-13 17:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-13 17:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-13 17:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-13 17:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[notes-from-a-slow-week]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="field-notes"><![CDATA[Field notes]]></category>
+	</item>
+</channel>
+</rss>

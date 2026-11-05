@@ -1,0 +1,72 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "fernlight/newsletter",
+  "title": "Newsletter signup",
+  "category": "fernlight",
+  "icon": "email",
+  "description": "Brand-styled, provider-neutral email signup section. Connect it with a form action URL or a newsletter plugin shortcode.",
+  "keywords": [
+    "email",
+    "newsletter",
+    "signup",
+    "subscribe"
+  ],
+  "version": "1.0.0",
+  "textdomain": "fernlight-companion",
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "Less clutter. More clarity."
+    },
+    "intro": {
+      "type": "string",
+      "default": "One or two short emails a week. Practical, never preachy. Unsubscribe whenever."
+    },
+    "formAction": {
+      "type": "string",
+      "default": ""
+    },
+    "emailFieldName": {
+      "type": "string",
+      "default": "email"
+    },
+    "formShortcode": {
+      "type": "string",
+      "default": ""
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "Send it"
+    },
+    "variant": {
+      "type": "string",
+      "enum": [
+        "default",
+        "compact"
+      ],
+      "default": "default"
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "customClassName": false,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ]
+    }
+  },
+  "render": "file:./render.php",
+  "editorScript": "file:./index.js",
+  "example": {
+    "attributes": {
+      "heading": "Less clutter. More clarity.",
+      "intro": "One or two short emails a week. Practical, never preachy.",
+      "buttonText": "Send it",
+      "variant": "default"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+.fern-diag-table { width:100%; max-width:720px; border-collapse:collapse; font-size:13px; }
+
+.fern-diag-table th { text-align:left; padding:8px 12px; background:#f6f7f7; border-bottom:1px solid #dcdcde; font-weight:600; color:#1d2327; }
+
+.fern-diag-table td { padding:10px 12px; border-bottom:1px solid #f0f0f1; vertical-align:top; }
+
+.fern-diag-section-head td { background:#f6f7f7; font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:#787c82; padding:6px 12px; }
+
+.fern-diag-table tr:last-child td { border-bottom:none; }
+
+.fern-diag-label { font-weight:500; color:#1d2327; white-space:nowrap; width:220px; }
+
+.fern-diag-value { color:#50575e; }
+
+.fern-diag-note  { font-size:12px; color:#787c82; margin-top:3px; }
+
+.fern-diag-pill  { display:inline-flex; align-items:center; gap:5px; padding:2px 9px; border-radius:999px; font-size:11px; font-weight:600; letter-spacing:.02em; }
+
+.fern-pill-green  { background:#edfaef; color:#1a7940; }
+
+.fern-pill-yellow { background:#fcf9e8; color:#8a6400; }
+
+.fern-pill-red    { background:#fce8e8; color:#8a1a1a; }
+
+.fern-pill-blue   { background:#eaf3fb; color:#1a5276; }
+
+.fern-diag-pill::before { content:'\25CF'; font-size:10px; line-height:1; }
+
+.fern-pill-green::before { color:#1a7940; }
+
+.fern-pill-yellow::before { color:#8a6400; }
+
+.fern-pill-red::before { color:#8a1a1a; }
+
+.fern-pill-blue::before { color:#1a5276; }
+
+.fern-pro-admin-actions .button .dashicons { font-size:14px; width:16px; height:16px; }

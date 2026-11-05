@@ -1,0 +1,82 @@
+/* Fernlight Companion block presentation. */
+
+.fern-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: -0.125em;
+  color: currentcolor;
+  line-height: 1;
+}
+
+.fern-icon svg {
+  display: block;
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fern-icon.is-size-sm { font-size: 1rem; }
+
+.fern-icon.is-size-md { font-size: 1.35rem; }
+
+.fern-icon.is-size-lg { font-size: 2rem; }
+
+.fern-icon.is-color-accent { color: var(--wp--preset--color--accent, #4a7589); }
+
+.fern-icon.is-color-muted { color: var(--wp--preset--color--muted, #8aa0a8); }
+
+.fern-tabs {
+  border: 1px solid var(--wp--preset--color--surface-2, #dde4e8);
+  border-radius: 8px;
+  background: var(--wp--preset--color--base, #fff);
+  margin: 2rem 0;
+  overflow: hidden;
+}
+
+.fern-tabs__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  border-bottom: 1px solid var(--wp--preset--color--surface-2, #dde4e8);
+  background: var(--wp--preset--color--surface, #f4f7fa);
+}
+
+.fern-tabs__btn {
+  appearance: none;
+  border: 0;
+  border-right: 1px solid var(--wp--preset--color--surface-2, #dde4e8);
+  border-radius: 0;
+  background: transparent;
+  color: var(--wp--preset--color--contrast, #2c4a5a);
+  cursor: pointer;
+  font-family: var(--wp--preset--font-family--dm-sans, system-ui, sans-serif);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  padding: 0.85rem 1rem;
+}
+
+.fern-tabs__btn:hover,
+.fern-tabs__btn:focus-visible {
+  background: color-mix(in srgb, var(--wp--preset--color--accent, #4a7589) 12%, transparent);
+}
+
+.fern-tabs__btn.is-active {
+  background: var(--wp--preset--color--base, #fff);
+  color: var(--wp--preset--color--contrast, #2c4a5a);
+  box-shadow: inset 0 -2px 0 var(--wp--preset--color--accent, #4a7589);
+}
+
+.fern-tabs__panel {
+  padding: 1.25rem;
+}
+
+.fern-tabs [hidden] {
+  display: none;
+}

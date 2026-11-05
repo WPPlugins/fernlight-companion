@@ -1,0 +1,57 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "fernlight/related-grid",
+  "title": "Fernlight Related Grid",
+  "category": "fernlight",
+  "icon": "screenoptions",
+  "description": "Hand-curated 3-card 'More from the blog' grid. Suppresses the auto-related grid for this post. Pick 3 post IDs.",
+  "keywords": [
+    "related",
+    "more from the blog",
+    "fernlight",
+    "grid"
+  ],
+  "version": "1.0.0",
+  "textdomain": "fernlight-companion",
+  "attributes": {
+    "postIdA": {
+      "type": "number",
+      "default": 0
+    },
+    "postIdB": {
+      "type": "number",
+      "default": 0
+    },
+    "postIdC": {
+      "type": "number",
+      "default": 0
+    },
+    "headingText": {
+      "type": "string",
+      "default": "More from the blog"
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "customClassName": false,
+    "multiple": false,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ]
+    }
+  },
+  "render": "file:./render.php",
+  "editorScript": "file:./index.js",
+  "example": {
+    "attributes": {
+      "headingText": "More from the blog",
+      "postIdA": 1,
+      "postIdB": 2,
+      "postIdC": 3
+    }
+  }
+}

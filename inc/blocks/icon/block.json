@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "fernlight/icon",
+  "title": "Fernlight Icon",
+  "category": "fernlight",
+  "icon": "star-filled",
+  "description": "A single inline SVG icon from the Fernlight icon set. Use as a decorative accent, list bullet, or inline emphasis marker.",
+  "keywords": ["icon", "svg", "decoration", "bullet", "accent", "symbol", "leaf", "arrow", "star"],
+  "version": "1.0.0",
+  "textdomain": "fernlight-companion",
+  "attributes": {
+    "icon": {
+      "type": "string",
+      "enum": ["leaf", "arrow-right", "star", "heart", "book", "pen", "mail", "check", "quote", "sun", "moon", "feather"],
+      "default": "leaf"
+    },
+    "size": {
+      "type": "string",
+      "enum": ["sm", "md", "lg"],
+      "default": "md"
+    },
+    "color": {
+      "type": "string",
+      "enum": ["inherit", "accent", "muted"],
+      "default": "inherit"
+    }
+  },
+  "example": {
+    "attributes": {
+      "icon": "leaf",
+      "size": "md",
+      "color": "accent"
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": false,
+    "customClassName": false,
+    "spacing": {
+      "margin": true
+    }
+  },
+  "render": "file:./render.php",
+  "editorScript": "file:./index.js"
+}

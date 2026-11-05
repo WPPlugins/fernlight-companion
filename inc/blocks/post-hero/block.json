@@ -1,0 +1,57 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "fernlight/post-hero",
+  "title": "Fernlight Post Hero",
+  "category": "fernlight",
+  "icon": "align-center",
+  "description": "Hero band for a single post or page. Eyebrow link + post title (auto from H1) + meta line. Decorative circles handled in CSS.",
+  "keywords": [
+    "hero",
+    "header",
+    "title",
+    "fernlight"
+  ],
+  "version": "1.0.0",
+  "textdomain": "fernlight-companion",
+  "attributes": {
+    "eyebrow": {
+      "type": "string",
+      "default": ""
+    },
+    "eyebrowLink": {
+      "type": "string",
+      "default": ""
+    },
+    "variant": {
+      "type": "string",
+      "enum": [
+        "default",
+        "sage"
+      ],
+      "default": "default"
+    },
+    "showSecondCircle": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": false,
+    "anchor": false,
+    "customClassName": false,
+    "multiple": false,
+    "reusable": false
+  },
+  "render": "file:./render.php",
+  "editorScript": "file:./index.js",
+  "example": {
+    "attributes": {
+      "eyebrow": "Writing",
+      "eyebrowLink": "#",
+      "variant": "sage",
+      "showSecondCircle": true
+    }
+  }
+}

@@ -1,0 +1,220 @@
+/* stylelint-disable no-descending-specificity, no-duplicate-selectors -- WordPress block styles are grouped by feature and variant; the cascade order is intentional. */
+
+/* Fernlight Companion archive layout, load-more, and instant-search styles. */
+
+/* ============================================================
+   Archive layout switcher toolbar
+   ============================================================ */
+
+.fern-layout-switcher {
+  display: flex;
+  gap: 4px;
+  justify-content: flex-end;
+  margin-bottom: var(--wp--preset--spacing--m, 24px);
+}
+
+.fern-layout-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid var(--pale);
+  border-radius: 6px;
+  color: var(--mid-ink);
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+
+.fern-layout-btn:hover {
+  color: var(--deep);
+  border-color: var(--sage);
+}
+
+.fern-layout-btn.is-active,
+.fern-layout-btn[aria-pressed="true"] {
+  color: var(--deep);
+  border-color: var(--sage);
+  background: var(--sage-soft);
+}
+
+/* ============================================================
+   Layout: list  (.fern-blog-grid.is-switcher-list)
+   ============================================================ */
+
+.fern-blog-grid.is-switcher-list .fern-blog-grid-inner,
+.fern-blog-grid.is-switcher-list .wp-block-post-template {
+  display: block !important;
+  column-count: unset !important;
+  grid-template-columns: unset !important;
+}
+
+.fern-blog-grid.is-switcher-list .fern-blog-card {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 12px;
+}
+
+.fern-blog-grid.is-switcher-list .wp-block-post-featured-image {
+  flex: 0 0 120px;
+  width: 120px;
+}
+
+.fern-blog-grid.is-switcher-list .fern-blog-card .wp-block-post-title {
+  font-size: var(--wp--preset--font-size--h4, 1.2rem);
+}
+
+/* ============================================================
+   Layout: masonry  (.fern-blog-grid.is-switcher-masonry)
+   CSS columns — cards flow top-to-bottom in each column.
+   ============================================================ */
+
+.fern-blog-grid.is-switcher-masonry .fern-blog-grid-inner,
+.fern-blog-grid.is-switcher-masonry .wp-block-post-template {
+  display: block !important;
+  column-count: 3;
+  column-gap: 24px;
+  grid-template-columns: unset !important;
+}
+
+.fern-blog-grid.is-switcher-masonry .wp-block-post {
+  break-inside: avoid;
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+
+  .fern-blog-grid.is-switcher-masonry .fern-blog-grid-inner,
+  .fern-blog-grid.is-switcher-masonry .wp-block-post-template {
+    column-count: 2;
+  }
+
+  .fern-blog-grid.is-switcher-list .fern-blog-card {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .fern-blog-grid.is-switcher-list .wp-block-post-featured-image {
+    flex: unset;
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .fern-layout-switcher { display: none; }
+
+  .fern-blog-grid.is-switcher-masonry .fern-blog-grid-inner,
+  .fern-blog-grid.is-switcher-masonry .wp-block-post-template {
+    column-count: 1;
+  }
+}
+
+/* ============================================================
+   Load more button
+   ============================================================ */
+
+.fern-loadmore-active .wp-block-query-pagination { display: none; }
+
+.fern-loadmore-btn {
+  display: block;
+  margin: 32px auto 0;
+  padding: 12px 32px;
+  background: transparent;
+  color: var(--wp--preset--color--deep, #2c4a5a);
+  border: 2px solid var(--wp--preset--color--deep, #2c4a5a);
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.fern-loadmore-btn:hover:not(:disabled) {
+  background: var(--wp--preset--color--deep, #2c4a5a);
+  color: #fff;
+}
+
+.fern-loadmore-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* ============================================================
+   Instant search results panel
+   ============================================================ */
+
+.fern-search-results {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 999;
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  background: #fff;
+  border: 1px solid #dde4e8;
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 10%);
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.fern-search-result a {
+  display: block;
+  padding: 10px 16px;
+  color: var(--wp--preset--color--deep, #2c4a5a);
+  text-decoration: none;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.fern-search-result.is-active a,
+.fern-search-result a:hover {
+  background: var(--wp--preset--color--deep, #2c4a5a);
+  color: #fff;
+}
+
+.fern-search-status {
+  padding: 10px 16px;
+  font-size: 0.85rem;
+  color: #666;
+  list-style: none;
+}
+
+@media (prefers-color-scheme: dark) {
+
+  body:not(.fernlight-force-light) .fern-search-results {
+    background: #1a2b35;
+    border-color: #2c4a5a;
+  }
+
+  body:not(.fernlight-force-light) .fern-search-result a { color: #fff; }
+
+  body:not(.fernlight-force-light) .fern-search-result.is-active a,
+  body:not(.fernlight-force-light) .fern-search-result a:hover {
+    background: var(--wp--preset--color--sage, #5a7a5a);
+  }
+
+  body:not(.fernlight-force-light) .fern-loadmore-btn {
+    color: #fff;
+    border-color: #fff;
+  }
+
+  body:not(.fernlight-force-light) .fern-loadmore-btn:hover:not(:disabled) {
+    background: #fff;
+    color: var(--wp--preset--color--deep, #2c4a5a);
+  }
+}
+
+.fern-layout-switcher[hidden] {
+  display: none;
+}

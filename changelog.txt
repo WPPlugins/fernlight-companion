@@ -1,0 +1,424 @@
+Fernlight Companion — complete changelog
+
+= 1.3.13 =
+* Simplify the blog category query while preserving filter buttons, color order and post pagination.
+* Restrict site-wide content analytics to users with manage_options across REST, Abilities, MCP and direct report calls.
+* Align AI tool discovery and permission guidance with the analytics access requirement.
+* Avoid missing premium-ability and duplicate bulk-composer registration notices with WordPress debugging enabled.
+
+= 1.3.12 =
+* Add an authenticated compact agent brief and owner Site Brief settings for REST and optional MCP.
+* Add a first-connection checklist for connected AI clients.
+* Clarify capability-based AI access, connection-specific instructions, guideline sources and draft review details.
+* Identify bundled theme previews separately from current site captures.
+* Clarify AI connection status, simplify menus and distinguish styling and client-access controls.
+* Unify AI Tools navigation, editing instructions and permitted tool discovery.
+* Center AI Connections on connected clients; keep WordPress for setup, guidance and draft review.
+* Add optional administrator-controlled MCP exposure, connection checks and cached-call blocking.
+* Record draft actor, source, workflow and trusted execution channel.
+* Standardize current product labels; preserve compatible API identifiers.
+* Improve related-post and internal-link query cache reuse while preserving result limits and excluding self-links.
+
+= 1.3.11 =
+* Prefix plugin-owned block rendering variables for WordPress.org review; preserve existing output and saved blocks.
+
+= 1.3.10 =
+* Restrict page recipe matches to pages the current user can edit.
+* Enqueue frontend/admin assets through WordPress APIs and bound Atom feed buffering.
+* Remove the licensing bootstrap from the free package and clarify external services.
+* Document included source, build steps and public API rules on fernlighttheme.com.
+
+
+= 1.3.9 =
+* Align premium SDK initialization with the premium-only Freemius product configuration. Free features remain available without a license.
+
+= 1.3.8 =
+* Correct the Tested up to header to WordPress 7.1, covered by the release CI matrix.
+
+= 1.3.7 =
+* Enable Freemius licensed update hooks in the premium edition; the free edition continues to exclude the SDK.
+
+= 1.3.6 =
+* Preserve existing Pro Freemius accounts when upgrading to combined Companion and reset the cached update basename.
+
+= 1.3.5 =
+* Update the development-only brace-expansion dependency to patched 5.0.12; runtime features are unchanged.
+
+= 1.3.4 =
+* Clarify newsletter privacy and correct release documentation.
+
+= 1.3.3 =
+* Use native heading fragment links and CSS-only reading progress.
+* Keep core Search and Query pagination native by default; load optional interaction scripts only on opted-in blocks.
+* Honor per-query load-more opt-out before loading scripts; hide archive controls without JavaScript.
+
+
+= 1.3.2 =
+* Preserve text fallbacks for newly saved Pull Quote, Tabs and Newsletter blocks.
+* Keep all tab content readable when JavaScript is unavailable and improve keyboard navigation.
+* Document retained data on uninstall and verify legacy block serialization.
+
+
+= 1.3.1 =
+* Replace the custom premium downloader with native WordPress upload-and-replace instructions.
+* Keep the licensing SDK exclusively in the premium edition.
+* Enforce per-post permissions for AI analysis and exclude password-protected posts from public inventories.
+* Declare block editor dependencies and translation loading.
+* Clarify privacy and dynamic-block deactivation behavior; update development dependencies.
+
+= 1.3.0 =
+* One Companion plugin with free features and licensed Creator/Agency modules.
+* Upgrade to Pro inside Companion without a separate plugin installation.
+* Preserve settings and activation; reject incompatible update packages.
+* Brand Kit respects automatic dark mode and force-light.
+
+
+= 1.2.29 =
+
+* Change: Companion now enables Fernlight's optional operating-system-driven dark palette when “Always use the light palette” is unchecked; the standalone theme remains on its selected palette.
+
+= 1.2.28 =
+
+* Fix: the “Always use the light palette” setting now disables Fernlight's automatic dark palette on the front end, including Companion UI and mega-menu component colors.
+
+= 1.2.27 =
+
+* Added: Companion-owned Fernlight theme metadata for pattern purpose, template intent, design token roles, starter recipes, and editorial boundaries.
+* Change: moved passive AI/theme metadata out of the WordPress.org theme and into Companion's local AI Site Intelligence layer.
+
+= 1.2.26 =
+
+* Added: plugin-owned Appearance → Fernlight Companion screen for style
+  switching, starter content, diagnostics, and settings.
+* Added: optional fallback meta descriptions for Fernlight sites when no
+  dedicated SEO plugin is active.
+* Change: moved Pro integration/filter helpers from the theme to Companion and
+  removed dependencies on the theme's former Getting Started hooks.
+* Fix: WordPress core retains ownership of document titles, preventing duplicate
+  or missing title tags when SEO plugins are active.
+
+= 1.2.25 =
+
+* Added: Appearance → Fernlight Accents, a central category-accent assignment
+  screen with one dropdown per category and a category-source activation toggle.
+* Change: category color choices remain Companion-managed site data, using the
+  existing generic accent classes instead of site-specific theme CSS.
+
+= 1.2.24 =
+
+* Added: single design-system reference endpoint for tokens, typography,
+  spacing, button styles, group styles, layout widths, and heading policy.
+* Added: expanded page validation with per-block native/freeform/html/missing
+  block reporting for migration-readiness checks.
+
+= 1.2.23 =
+
+* Change: completed category/tag pillar-source support for Fernlight card accents
+  and tightened read-only blog-grid filter handling.
+
+= 1.2.22 =
+
+* Docs: clarified pillar color scope in the suite, including a neutral treatment for
+  non-pillared card-like surfaces.
+* Behavior: kept color-coding intentionally limited to `fern-blog-card`,
+  `fern-path-card`, `fern-topic-browse-card`, `fern-post-card`,
+  `fern-related-card`, `fern-post-hero`, and `fern-post-callout`; other card-like
+  UI now remains neutral.
+* Change: AI Site Intelligence now lives under Tools → Fernlight AI because it
+  is a read-only site intelligence/export surface, while theme setup controls
+  remain under Appearance → Fernlight.
+
+= 1.2.21 =
+
+* Fix: applying a style swatch could still fail with "Could not apply" on
+  hosts whose REST layer restricts or stalely caches the internal global-styles
+  update (seen on WordPress.com Business/Commerce), even after the 1.2.20 fix.
+  The apply handler now flushes the cached global-styles post lookup before
+  resolving it, and falls back to writing the wp_global_styles post directly
+  if the REST update fails, instead of only reporting a generic error.
+* The status message now shows the actual server-reported reason for a
+  failure (when available) instead of always showing the same generic text.
+
+= 1.2.20 =
+
+* Fix: the Appearance → Fernlight style swatches now resolve the editable
+  global-styles post before applying a variation, fixing the "Could not apply"
+  error when WordPress omits a REST `id` field from merged global-style data.
+
+= 1.2.19 =
+
+* Change: clarified the AI Site Intelligence surface as four read-only buckets:
+  Site Context, Recommendations, Validation, and Handoff/Exports.
+* Change: the admin context download is now labeled "Export for AI assistant"
+  and includes context, readiness, patterns, guardrails, recommendations,
+  maintenance, prompt recipes, and safe-use instructions.
+* Change: `/ai/llms` now reports whether it is a private preview or public
+  `/llms.txt`, so a disabled public toggle no longer reads like broken guidance.
+* Change: public read-only abilities declare MCP-safe metadata where supported,
+  while private reports and draft workflows remain gated.
+* Fix: `fernlight/list-patterns` accepts theme-provided `human_input_needed`
+  lists as well as legacy strings in its output schema.
+
+= 1.2.18 =
+
+* Change: clarified the AI Site Intelligence surface as four read-only buckets:
+  Site Context, Recommendations, Validation, and Handoff/Exports.
+* Change: the AI context download is now positioned as an "Export for AI
+  assistant" pack, including context, readiness, patterns, guardrails,
+  recommendations, prompt recipes, and safe-use instructions.
+* Change: `/ai/llms` now reports whether it is a private preview or public
+  `/llms.txt`, so `enabled: false` no longer reads like the guidance is broken.
+* Change: public read-only Companion abilities declare MCP public metadata where
+  supported, while private reports and draft workflows remain gated.
+* New: adds `GET /wp-json/fernlight/v1/manifest`, a canonical first-contact map
+  for Fernlight theme, Companion, and Pro editions, surfaces, active features,
+  REST routes, Abilities equivalents, and Pro write-workflow locations.
+* Change: site context and capabilities payloads now include edition identity,
+  active feature lists, bootstrap instructions, and cross-links between REST
+  routes and Abilities API entries.
+* Fix: Pro-aware privacy wording now makes active Pro write workflows explicit
+  while preserving Companion's read-only boundary.
+
+= 1.2.17 =
+
+* Fix: adds explicit empty input schemas to no-input Abilities API entries,
+  including `fernlight/get-content-performance`, so MCP/Abilities clients can
+  invoke them without a schema-validation 400.
+
+= 1.2.16 =
+
+* New: read-only actionable AI abilities for content recommendations, placeholder
+  slot-copy scaffolds, page validation, internal-link suggestions, CTA wiring,
+  content-performance ranking, style variation listing, and style recommendations.
+* Change: content inventory now includes recommended actions, suggested patterns,
+  priority scores, and flag keys; maintenance reports include a next action.
+* Change: `compose-page` accepts optional `slot_copy`, reports pattern resolution,
+  and returns likely existing page recipe matches. It still does not create content.
+
+= 1.2.15 =
+
+* New: AI Site Intelligence panel under Tools → Fernlight AI. Adds local context-pack
+  JSON/Markdown exports, readiness checks, copyable prompt recipes, a read-only
+  content inventory, pattern recommendations, maintenance reports, and optional
+  public `/llms.txt` guidance. No AI provider is called and no content is edited.
+* New: REST/Abilities surfaces for site context, pattern recommendations,
+  content inventory, prompt recipes, maintenance reports, and private llms.txt
+  preview. Authenticated reports require editor access; pattern recommendations
+  are public and read-only.
+* Change: pattern discovery now merges the theme's passive AI metadata when
+  Fernlight 1.2.41+ is active.
+
+= 1.2.14 =
+
+* Fix: the Fernlight-theme-dependent modules (wizard Settings panel incl. the
+  dark-mode toggle, style switcher, performance diagnostics, Pro upgrade panel,
+  starter-site installer, and child-theme generator) were gated behind a check
+  that ran at plugin-load time — before the theme defined `FERNLIGHT_VERSION` —
+  so they silently never loaded. The check now runs on `after_setup_theme`.
+
+= 1.2.13 =
+
+* Dev: added translators comments to the two editor-JS placeholder strings
+  ("Post %s", "Tab %d") so the translation template is warning-free. No
+  behavior change.
+
+= 1.2.12 =
+
+* Change: decoupled Pro tier labels and upgrade copy from Companion. The Site
+  Editor Pro panel and the Performance tab now render the tier label and
+  upgrade call-to-action supplied by the Fernlight theme's Pro bridge instead
+  of naming tiers themselves. No tier names are hardcoded in this plugin, so
+  future tier renames or repricing never require a plugin update. No behavior
+  change for end users.
+
+= 1.2.11 =
+
+* New: one-click Fernlight child-theme generator on the Appearance → Fernlight
+  Settings tab. Writes a minimal fernlight-child theme (style.css +
+  functions.php) into wp-content/themes, stamped with the current parent
+  version. This is the child theme's distribution path — generated on demand
+  rather than bundled as a separate download. Requires direct filesystem
+  access; falls back to manual-creation guidance otherwise.
+
+= 1.2.10 =
+
+* Dev: modernized all JavaScript to use const/let instead of var (archive
+  switcher, style switcher, and pro panel scripts). No behavior change.
+* Dev: updated readme tags to better-matched WordPress.org directory tags.
+
+= 1.2.9 =
+
+* Fix: updated block-pattern slug references (starter site + capabilities/AI
+  surfaces) to match the theme's 1.2.18 reserved-prefix pattern renames, and
+  corrected two slug references left broken by the earlier partial rename.
+
+= 1.2.8 =
+
+* Add: Companion now renders the Getting Started wizard's style-variation
+  switcher and dark-mode settings form (moved from the theme so the theme makes
+  no database writes). Both hook theme-provided actions and reuse the existing
+  style-apply and settings handlers.
+
+= 1.2.7 =
+
+* Add: the starter-site / demo-content admin UI (install form, status notices,
+  import steps) now renders from Companion via the theme's
+  `fernlight_getting_started_demo_panel` hook, completing the 1.2.6 move so the
+  theme ships no content-creation UI.
+
+= 1.2.6 =
+
+* Add: free starter-site page installer (`inc/starter-sites.php`), relocated here
+  from the theme. Companion now owns the page mapping and post creation logic
+  because page/post creation (calling `wp_insert_post`) is plugin-only
+  functionality under WordPress.org guidelines.
+
+= 1.2.5 =
+
+* Add: the Site Editor "Fernlight Pro" upgrade panel now lives in Companion
+  (moved from the theme, since extending the Site Editor UI is plugin-only
+  functionality). It appears only in the Site Editor when a supported Fernlight
+  theme is active and Fernlight Pro is not, and remains dismissible.
+
+= 1.2.4 =
+
+* Fix: the support-link fallback in the performance tab pointed at a domain that
+  does not resolve; it now uses fernlighttheme.com/support.
+
+= 1.2.3 =
+
+* Dev: clean up remaining PHPCS alignment warnings in the Companion wizard and
+  icon block renderer so the monorepo quality pass exits cleanly.
+
+= 1.2.2 =
+
+* Add: Companion now fires the `fernlight_register_pro_abilities` hook after the
+  free Abilities API entries, giving Fernlight Pro a clean write-ability seam.
+* Docs: MailerLite is documented as the canonical free email-capture path for
+  the newsletter block.
+
+= 1.2.1 =
+
+* Change: removed the Figma design-token export. It has moved to the separate
+  Fernlight Pro add-on as its first premium feature; the free Companion no longer
+  ships it, and the `export_figma_tokens` entry was dropped from the REST
+  capabilities surface. No other features are affected.
+
+= 1.2.0 =
+
+* Milestone: aligned Companion to the unified 1.2.0 free package baseline
+  (pre-Pro split). Rolls up changes through 1.1.5; no functional changes.
+
+= 1.1.5 =
+* Add: AI-readable content slot metadata for selected high-value patterns,
+  exposing human-input-needed fields, suggested block families, required flags,
+  and avoid guidance through REST and Abilities pattern payloads.
+
+= 1.1.4 =
+* Add: AI-readable intent hints for the Fernlight 1.1.23 imagination-support
+  patterns, including use-when, human-input-needed, avoid, and pairs-well-with
+  guidance.
+* Change: compose-page recipes now include reading paths, field notes, open
+  questions, and authoring prompts where they support user choice without
+  steering the final content.
+
+= 1.1.3 =
+* Add: compose-page AI recipes now include the new Fernlight 1.1.22 editorial
+  patterns for newsletter, resources, landing, and home page assemblies.
+
+= 1.1.2 =
+* Fix: Companion now installs and runs safely before Fernlight is active, or
+  when an older unsupported Fernlight version is active. Core blocks,
+  shortcodes, REST endpoints, feed styling, and archive/search features continue
+  to load, while Fernlight-only wizard, Figma export, cache purge, and
+  performance admin tools wait until Fernlight 1.1.0+ or a compatible Fernlight
+  child theme is active.
+
+= 1.1.1 =
+* Fix: removed unsupported Abilities API annotations from the three Fernlight
+  abilities so the REST/AI surface registers without WordPress warning headers.
+
+= 1.1.0 =
+* Add: real WordPress Abilities API registration when the API is available.
+  New read-only abilities: `fernlight/list-patterns`,
+  `fernlight/compose-page`, and `fernlight/get-performance-report`.
+* Add: `compose-page` returns deterministic Fernlight page recipes using core
+  pattern-reference markup. It does not create or modify content.
+* Change: existing REST capabilities endpoint now advertises whether the native
+  Abilities API is available while remaining backward-compatible.
+* Add: headless REST endpoints `GET /wp-json/fernlight/v1/patterns`,
+  `/tokens`, and `/type`.
+* Add: Companion-owned Tabs/Icon block CSS so custom blocks stay styled after
+  the theme CSS split.
+* Add: Companion-owned archive switcher, load-more, and instant-search CSS.
+* Add: styled RSS/Atom feed browser presentation now lives in Companion.
+* Change: `/type` includes semantic spacing intent from theme.json.
+* Change: public `/perf` reports requirement-pass booleans instead of exact PHP
+  or WordPress environment versions.
+
+= 1.0.9 =
+* Add: Load-more / infinite scroll for archive query blocks. Progressive
+  enhancement — native pagination remains as fallback. IntersectionObserver
+  enables automatic infinite scroll. Opt out per-block with `no-fern-loadmore`.
+  Requires Fernlight theme 1.0.36+.
+* Add: Instant search on all core/search blocks. Debounced REST API fetch,
+  floating results panel, full keyboard + ARIA support. Requires theme 1.0.36+.
+
+= 1.0.8 =
+* Fix: newsletter block now shows an editor Notice when neither formAction nor
+  formShortcode is configured, prompting the author to complete setup.
+* Fix: archive-switcher.js empty catch block annotated to satisfy ESLint no-empty.
+* Fix: composer.lock committed for reproducible local quality tooling.
+
+= 1.0.7 =
+* Fix: PHP lint — escaped tab/panel IDs in tabs/render.php; replaced phpcs:ignore
+  with wp_kses() for SVG paths in icon/render.php; absint() sanitization on
+  $_POST in category-accent-meta.php.
+
+= 1.0.6 =
+* Add: demo/fernlight-demo-content.xml moved here from the theme. Import via
+  Tools → Import → WordPress for a ready-made starter site.
+
+= 1.0.5 =
+* Archive layout switcher: adds a grid/list/masonry toggle toolbar to archive,
+  home, and search pages. Selected layout persists in localStorage. Uses CSS
+  layout classes defined in the Fernlight theme (1.0.24+).
+
+= 1.0.4 =
+* Per-category accent colour override: a new "Fernlight accent colour" dropdown
+  on the category Add/Edit screen lets you pin any category to Accent 1–4
+  (Deep, Sage, Mid, Cool Mist) instead of the automatic round-robin assignment.
+  Leave it on "Auto" to keep existing behaviour unchanged.
+
+= 1.0.3 =
+* New `fernlight/tabs` block: keyboard-accessible tabbed content container.
+  Arrow-key navigation, ARIA roles, server-side rendered, lightweight
+  vanilla JS for tab switching. Add via the block inserter under Fernlight.
+* REST capabilities endpoint updated with an Abilities-style surface:
+  insert_pattern, insert_block, apply_style_variation, export_figma_tokens,
+  get_performance_report.
+* New public REST endpoint GET /wp-json/fernlight/v1/perf: returns live
+  asset sizes and environment info as JSON.
+* As of 1.1.0, Companion also owns the Fernlight wizard's Figma export,
+  performance diagnostics, cache purge integrations, dark-mode setting writes,
+  style-variation AJAX writes, and legacy global-style cleanup.
+
+= 1.0.2 =
+* New `fernlight/icon` block: 12 inline SVG icons in three sizes and three color
+  options (inherit, accent/sage, muted). Server-side rendered. Pick from the block
+  inserter under the Fernlight category.
+* REST endpoint `GET /wp-json/fernlight/v1/capabilities`: machine-readable block
+  and pattern metadata for AI/MCP clients.
+* Added `example` data to all six existing block.json files for accurate inserter
+  previews.
+
+= 1.0.1 =
+* Versioning housekeeping only. No functional change.
+
+= 1.0.0 =
+* Initial release. Optional editorial enhancements for the Fernlight theme.
+* Six custom blocks: post hero, pull quote, callout, divider, related grid, and newsletter signup.
+* Category-filterable blog grid (`[fernlight_blog_grid]` shortcode).
+* Reading enhancements: heading anchors, reading progress, previous/next post navigation.
+* Automatic related-posts grid on single posts.
+* Translation-ready (text domain: fernlight-companion).

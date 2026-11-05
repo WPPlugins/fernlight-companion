@@ -1,0 +1,17 @@
+.fernlight-companion-admin{max-width:960px}
+
+.fernlight-companion-admin .fern-gs-card{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:22px 24px;margin:16px 0}
+
+.fernlight-companion-admin .fern-gs-card h3{margin-top:0}
+
+.fernlight-companion-admin .fern-gs-variations{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+
+.fernlight-companion-admin .fern-gs-swatch{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #dcdcde;border-radius:4px;padding:7px 12px;cursor:pointer}
+
+.fernlight-companion-admin .fern-gs-swatch--active{border-color:#2c4a5a;outline:2px solid #2c4a5a;outline-offset:1px;background:#f0f4f6}
+
+.fernlight-companion-admin .fern-gs-swatch-dot{width:14px;height:14px;border-radius:50%;flex-shrink:0}
+
+.fernlight-companion-admin .fern-gs-swatch-check{color:#2c4a5a;font-size:11px;font-weight:700}
+
+.fernlight-companion-admin .fernlight-companion-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "fernlight/tabs",
+  "title": "Fernlight Tabs",
+  "category": "fernlight",
+  "icon": "table-row-before",
+  "description": "A tabbed content container. Add tab labels and write formatted text in each panel. Tabs switch client-side with no page reload. Keyboard accessible (arrow-key navigation).",
+  "keywords": ["tabs", "tabbed", "panels", "accordion alternative", "content switcher", "navigation"],
+  "version": "1.0.0",
+  "textdomain": "fernlight-companion",
+  "attributes": {
+    "tabs": {
+      "type": "array",
+      "default": [
+        { "label": "Tab one",   "content": "" },
+        { "label": "Tab two",   "content": "" },
+        { "label": "Tab three", "content": "" }
+      ]
+    },
+    "activeTab": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "example": {
+    "attributes": {
+      "tabs": [
+        { "label": "Overview",     "content": "A summary of the topic." },
+        { "label": "Details",      "content": "The full breakdown." },
+        { "label": "Resources",    "content": "Links and further reading." }
+      ],
+      "activeTab": 0
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "customClassName": false,
+    "spacing": { "margin": ["top", "bottom"] }
+  },
+  "render": "file:./render.php",
+  "editorScript": "file:./index.js",
+  "viewScript": "file:./view.js"
+}

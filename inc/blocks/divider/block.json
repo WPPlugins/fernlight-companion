@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "fernlight/divider",
+  "title": "Fernlight Divider",
+  "category": "fernlight",
+  "icon": "minus",
+  "description": "Brand-styled section divider (sage thin rule). Use between every H2 section in a post body.",
+  "keywords": [
+    "divider",
+    "separator",
+    "hr",
+    "rule",
+    "fernlight"
+  ],
+  "version": "1.0.0",
+  "textdomain": "fernlight-companion",
+  "attributes": {},
+  "supports": {
+    "html": false,
+    "anchor": false,
+    "customClassName": false,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ]
+    }
+  },
+  "render": "file:./render.php",
+  "editorScript": "file:./index.js",
+  "example": {}
+}
