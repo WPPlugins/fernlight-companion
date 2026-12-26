@@ -1279,7 +1279,7 @@ function fernlight_ability_patterns_output_schema() {
 								'slots'              => array(
 									'type'  => 'array',
 									'items' => array(
-										'type'       => 'object',
+										'type'       => array( 'string', 'object' ),
 										'properties' => array(
 											'name'       => array( 'type' => 'string' ),
 											'label'      => array( 'type' => 'string' ),

@@ -2,9 +2,9 @@
 Contributors: softseasdigital
 Tags: blocks, gutenberg, patterns, reading-progress, block-patterns
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.3.13
+Stable tag: 1.3.14
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -181,16 +181,22 @@ backup or reinstall through your hosting tools. Back up before replacing plugins
 
 == Changelog ==
 
-= 1.3.13 =
-* Simplify the category query while preserving filter buttons, colors and pagination.
-* Require manage_options for site-wide analytics across REST, Abilities and workers.
-* Align AI discovery and guidance with analytics permissions.
-* Fix missing premium-ability and duplicate bulk-composer debug notices.
+= 1.3.14 =
+* Keep Newsletter and Tabs text readable inside Fernlight 1.3's Surface, Accent and Inverted section styles.
+* Keep custom CSS, fonts and other style edits when you switch styles in Theme Variations; list the active theme's own styles and add Theme default.
+* Skip Companion's previous and next links when the post template already has them. Add settings for post links, related posts and the reading progress bar.
+* Starter content no longer reuses drafts, private pages or media files that share a page's address, and leaves pages you published unchanged.
+* Instant search shows special characters correctly, works on cached pages and works without pretty permalinks.
+* Load more keeps keyboard focus on the button and announces new posts to screen readers.
+* Hide the Header behavior settings when the active theme does not use them.
+* Fix the pattern list tool for AI clients on WordPress 7.2.
+* Newsletter small print can be edited or removed. Correct the Leaf icon, the callout text on posts without a category, and the blog grid date contrast.
+* Tested with WordPress 7.2.
 
 See changelog.txt in the plugin download for earlier releases.
 
 == Upgrade Notice ==
 
-= 1.3.13 =
-Tightens site-wide analytics access and corrects debug notices while preserving
-free editorial tools and the connected-client setup workflow.
+= 1.3.14 =
+Repairs for Fernlight 1.3 and WordPress 7.2. Switching styles now keeps your custom
+CSS and fonts, and posts no longer show two sets of previous and next links.

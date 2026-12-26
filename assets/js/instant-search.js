@@ -2,16 +2,15 @@
  * Instant search for Fernlight — live post results via WP REST API.
  *
  * Attaches to opted-in .fern-instant-search inputs on the page. Results appear in a
- * floating panel with keyboard navigation (↑ ↓ Enter Escape). A REST nonce
- * is required only for non-public post types; public posts work without it,
- * but the nonce is sent regardless for future-proofing.
+ * floating panel with keyboard navigation (↑ ↓ Enter Escape). Only public
+ * posts are searched, so no REST nonce is sent: on a cached page an expired
+ * nonce would make WordPress reject the request.
  */
 ( function () {
 	'use strict';
 
 	const cfg = window.fernInstantSearch || {
 		restUrl:   '/wp-json/wp/v2/posts',
-		nonce:     '',
 		noResults: '',
 		searching: '',
 		searchAria: '',
@@ -103,20 +102,29 @@
 		} );
 	}
 
+	/**
+	 * Turn a rendered title into plain text ("Tom &#038; Jo" becomes "Tom & Jo").
+	 *
+	 * @param {string} html Rendered title.
+	 * @return {string} Plain text.
+	 */
+	function plainText( html ) {
+		return new DOMParser().parseFromString( html, 'text/html' ).body.textContent;
+	}
+
 	function fetchResults( q, panel, input, onDone ) {
 		panel.innerHTML =
 			'<li class="fern-search-status" role="status">' + cfg.searching + '</li>';
 		panel.hidden = false;
 
-		const url =
-			cfg.restUrl +
-			'?search=' +
-			encodeURIComponent( q ) +
-			'&per_page=' +
-			MAX_RESULTS +
-			'&_fields=id,link,title&orderby=relevance';
+		// Without pretty permalinks the REST address already has a query string.
+		const url = new URL( cfg.restUrl, window.location.href );
+		url.searchParams.set( 'search', q );
+		url.searchParams.set( 'per_page', MAX_RESULTS );
+		url.searchParams.set( '_fields', 'id,link,title' );
+		url.searchParams.set( 'orderby', 'relevance' );
 
-		fetch( url, { headers: { 'X-WP-Nonce': cfg.nonce } } )
+		fetch( url, { credentials: 'omit' } )
 			.then( function ( res ) {
 				if ( ! res.ok ) {
 					throw new Error( cfg.searchFailed );
@@ -143,7 +151,7 @@
 					li.id = 'fern-sr-' + post.id;
 					const a = document.createElement( 'a' );
 					a.href = post.link;
-					a.textContent = post.title.rendered || post.title.raw || '';
+					a.textContent = plainText( post.title.rendered || '' );
 					li.appendChild( a );
 					panel.appendChild( li );
 				} );

@@ -80,3 +80,35 @@
 .fern-tabs [hidden] {
   display: none;
 }
+
+/* Theme section styles (Surface, Accent, Inverted) set heading, text and link
+   colors on everything inside them. These blocks paint their own background, so
+   they also set their own text color. */
+.fern-tabs,
+.fern-tabs .fern-tabs__btn,
+.fern-tabs .fern-tabs__panel :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--wp--preset--color--contrast, #2c4a5a);
+}
+
+[class*="is-style-section-"] .fern-tabs .fern-tabs__panel a:not(.wp-element-button) {
+  color: var(--wp--preset--color--contrast, #2c4a5a);
+}
+
+.fern-newsletter:not(.fern-newsletter--compact),
+.fern-newsletter:not(.fern-newsletter--compact) .fern-newsletter-heading {
+  color: var(--wp--preset--color--contrast, #2c4a5a);
+}
+
+[class*="is-style-section-"] .fern-newsletter:not(.fern-newsletter--compact) a:not(.wp-element-button) {
+  color: var(--wp--preset--color--contrast, #2c4a5a);
+}
+
+/* The compact newsletter has no background, so it follows its section. */
+[class*="is-style-section-"] .fern-newsletter--compact :is(.fern-newsletter-heading, .fern-newsletter-intro, .fern-newsletter-fineprint) {
+  color: inherit;
+}
+
+/* The theme's --cool date color is too light for 11px text. */
+.fern-blog-card .fern-blog-date {
+  color: var(--mid-ink);
+}

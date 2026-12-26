@@ -26,6 +26,10 @@ function fernlight_save_settings() {
 	}
 	update_option( 'fernlight_pillar_term_source', $pillar_source );
 
+	foreach ( array_keys( fernlight_post_extra_labels() ) as $extra ) {
+		update_option( 'fernlight_show_' . $extra, isset( $_POST[ 'fernlight_show_' . $extra ] ) ? 1 : 0 );
+	}
+
 	wp_safe_redirect(
 		add_query_arg(
 			array(
@@ -73,7 +77,7 @@ function fernlight_render_settings_panel() {
 							<?php esc_html_e( 'Always use the light palette', 'fernlight-companion' ); ?>
 						</label>
 						<p class="description" style="margin-top:6px">
-							<?php esc_html_e( 'By default, Fernlight follows the visitor\'s OS dark-mode preference and applies palette changes automatically. Check this box to keep the light palette active by default, while editors can still choose the Dark style variation in Appearance → Editor → Styles.', 'fernlight-companion' ); ?>
+							<?php esc_html_e( 'This is on by default. Clear the box to switch to dark colors for visitors whose device is set to dark mode. You can also choose the Dark style for everyone in Appearance → Editor → Styles.', 'fernlight-companion' ); ?>
 						</p>
 					</fieldset>
 				</td>
@@ -104,11 +108,100 @@ function fernlight_render_settings_panel() {
 					</fieldset>
 				</td>
 			</tr>
+			<tr>
+				<th scope="row" style="width:220px">
+					<?php esc_html_e( 'Single posts', 'fernlight-companion' ); ?>
+				</th>
+				<td>
+					<fieldset>
+						<legend class="screen-reader-text"><?php esc_html_e( 'Extras shown on single posts', 'fernlight-companion' ); ?></legend>
+						<?php foreach ( fernlight_post_extra_labels() as $extra => $label ) : ?>
+						<label style="display:block; margin:0 0 6px">
+							<input type="checkbox"
+								name="<?php echo esc_attr( 'fernlight_show_' . $extra ); ?>"
+								value="1"
+								<?php checked( fernlight_show_post_extra( $extra ) ); ?>>
+							<?php echo esc_html( $label ); ?>
+						</label>
+						<?php endforeach; ?>
+						<p class="description" style="margin-top:6px">
+							<?php esc_html_e( 'Previous and next links are added only when your post template has none of its own.', 'fernlight-companion' ); ?>
+						</p>
+					</fieldset>
+				</td>
+			</tr>
 		</table>
 
 		<?php submit_button( __( 'Save Settings', 'fernlight-companion' ), 'primary', 'submit', false ); ?>
 	</form>
 	<?php
+}
+
+/**
+ * List the whole-site styles the active theme ships, starting with its default.
+ *
+ * Read from the theme's own files, so names, colors and choices always match
+ * Appearance, Editor, Styles.
+ *
+ * @return array<int,array{name:string,slug:string,dot:string}>
+ */
+function fernlight_wizard_style_choices() {
+	$choices = array(
+		array(
+			'name' => __( 'Theme default', 'fernlight-companion' ),
+			'slug' => 'default',
+			'dot'  => fernlight_wizard_palette_color( wp_get_global_settings( array( 'color', 'palette', 'theme' ), array( 'origin' => 'base' ) ), 'contrast' ),
+		),
+	);
+
+	foreach ( fernlight_wizard_variation_files() as $slug => $file ) {
+		$data    = wp_json_file_decode( $file, array( 'associative' => true ) );
+		$palette = $data['settings']['color']['palette'] ?? array();
+		if ( empty( $palette ) ) {
+			continue;
+		}
+		$choices[] = array(
+			'name' => isset( $data['title'] ) ? preg_replace( '/^Fernlight\s+/', '', (string) $data['title'] ) : $slug,
+			'slug' => $slug,
+			'dot'  => fernlight_wizard_palette_color( $palette, 'muted' ),
+		);
+	}
+
+	return $choices;
+}
+
+/**
+ * Map style slugs to files, letting a child theme override its parent.
+ *
+ * @return array<string,string>
+ */
+function fernlight_wizard_variation_files() {
+	$files = array();
+	foreach ( array_unique( array( get_template_directory(), get_stylesheet_directory() ) ) as $directory ) {
+		foreach ( (array) glob( $directory . '/styles/*.json' ) as $file ) {
+			$files[ basename( $file, '.json' ) ] = $file;
+		}
+	}
+	ksort( $files );
+
+	return $files;
+}
+
+/**
+ * Read one color from a palette list.
+ *
+ * @param mixed  $palette Palette entries.
+ * @param string $slug    Color slug.
+ * @return string
+ */
+function fernlight_wizard_palette_color( $palette, $slug ) {
+	foreach ( is_array( $palette ) ? $palette : array() as $entry ) {
+		if ( is_array( $entry ) && ( $entry['slug'] ?? '' ) === $slug ) {
+			return (string) sanitize_hex_color( $entry['color'] ?? '' );
+		}
+	}
+
+	return '#4a7589';
 }
 
 /**
@@ -118,46 +211,11 @@ function fernlight_render_style_switcher_panel() {
 	// Last variation applied via this wizard (the Site Editor does not set this option).
 	$active_slug = get_option( 'fernlight_active_variation', '' );
 
-	$variations = array(
-		array(
-			'name' => __( 'Sage (default)', 'fernlight-companion' ),
-			'slug' => 'sage',
-			'dot'  => '#4A7589',
-		),
-		array(
-			'name' => __( 'Ink', 'fernlight-companion' ),
-			'slug' => 'ink',
-			'dot'  => '#1a1a2e',
-		),
-		array(
-			'name' => __( 'Warm Sand', 'fernlight-companion' ),
-			'slug' => 'warm-sand',
-			'dot'  => '#b5845a',
-		),
-		array(
-			'name' => __( 'Clay', 'fernlight-companion' ),
-			'slug' => 'clay',
-			'dot'  => '#8b5e52',
-		),
-		array(
-			'name' => __( 'Sky', 'fernlight-companion' ),
-			'slug' => 'sky',
-			'dot'  => '#4e8abf',
-		),
-		array(
-			'name' => __( 'Dusk', 'fernlight-companion' ),
-			'slug' => 'dusk',
-			'dot'  => '#7b6fa0',
-		),
-		array(
-			'name' => __( 'Dark', 'fernlight-companion' ),
-			'slug' => 'dark',
-			'dot'  => '#252525',
-		),
-	);
+	$variations  = fernlight_wizard_style_choices();
+	$active_slug = '' === $active_slug ? 'default' : $active_slug;
 	?>
 	<p style="font-size:13px;color:#646970;max-width:580px;margin-top:0">
-		<?php esc_html_e( 'Click a swatch to apply it instantly. This calls the same WordPress global styles API as Appearance → Editor → Styles — the change is permanent and takes effect site-wide. Use the Site Editor to fine-tune further or reset to defaults.', 'fernlight-companion' ); ?>
+		<?php esc_html_e( 'Click a swatch to apply it instantly. This calls the same WordPress global styles API as Appearance → Editor → Styles — the change is permanent and takes effect site-wide. Your custom CSS, fonts and other style edits are kept; only the colors that belong to the style change.', 'fernlight-companion' ); ?>
 	</p>
 	<div class="fern-gs-variations" id="fern-variation-swatches">
 		<?php
@@ -334,6 +392,120 @@ function fernlight_maybe_cleanup_global_styles() {
 add_action( 'admin_init', 'fernlight_maybe_cleanup_global_styles' );
 
 /**
+ * File preset lists under the "theme" origin, as the Site Editor saves them.
+ *
+ * Style files list presets directly. Saved that way in user styles, WordPress
+ * would treat them as the owner's own custom presets.
+ *
+ * @param array $config Style configuration.
+ * @return array
+ */
+function fernlight_variation_with_preset_origins( $config ) {
+	$paths = array( array( 'color', 'palette' ), array( 'color', 'gradients' ), array( 'color', 'duotone' ), array( 'typography', 'fontFamilies' ), array( 'typography', 'fontSizes' ), array( 'spacing', 'spacingSizes' ), array( 'shadow', 'presets' ), array( 'dimensions', 'aspectRatios' ) );
+
+	foreach ( $paths as $path ) {
+		$list = $config['settings'][ $path[0] ][ $path[1] ] ?? null;
+		if ( is_array( $list ) && ! empty( $list ) && wp_is_numeric_array( $list ) ) {
+			$config['settings'][ $path[0] ][ $path[1] ] = array( 'theme' => $list );
+		}
+	}
+
+	return $config;
+}
+
+/**
+ * Remove values that an earlier style put there, leaving the owner's edits.
+ *
+ * @param array $current  Saved values.
+ * @param array $previous Values the earlier style set.
+ * @return array
+ */
+function fernlight_remove_variation_values( $current, $previous ) {
+	foreach ( $previous as $key => $value ) {
+		if ( ! array_key_exists( $key, $current ) ) {
+			continue;
+		}
+		if ( is_array( $value ) && is_array( $current[ $key ] ) && ! wp_is_numeric_array( $value ) ) {
+			$current[ $key ] = fernlight_remove_variation_values( $current[ $key ], $value );
+			if ( empty( $current[ $key ] ) ) {
+				unset( $current[ $key ] );
+			}
+		} elseif ( $value == $current[ $key ] ) { // phpcs:ignore Universal.Operators.StrictComparisons.LooseEqual -- Key order may differ after a save.
+			unset( $current[ $key ] );
+		}
+	}
+
+	return $current;
+}
+
+/**
+ * Lay a style over saved values. Lists are replaced whole, never interleaved.
+ *
+ * @param array $current   Saved values.
+ * @param array $variation Values from the new style.
+ * @return array
+ */
+function fernlight_merge_variation_values( $current, $variation ) {
+	foreach ( $variation as $key => $value ) {
+		$is_map          = is_array( $value ) && ! empty( $value ) && ! wp_is_numeric_array( $value );
+		$current[ $key ] = $is_map
+			? fernlight_merge_variation_values( isset( $current[ $key ] ) && is_array( $current[ $key ] ) ? $current[ $key ] : array(), $value )
+			: $value;
+	}
+
+	return $current;
+}
+
+/**
+ * Switch the saved global styles to a style, keeping everything else.
+ *
+ * Custom CSS, uploaded fonts, custom colors and block styles stay as they are.
+ *
+ * @param array $existing  Saved global styles.
+ * @param array $variation Decoded style file; empty restores the theme default.
+ * @return array{settings:array,styles:array}
+ */
+function fernlight_merge_variation( $existing, $variation ) {
+	$parts  = array_flip( array( 'settings', 'styles' ) );
+	$result = array_filter( array_intersect_key( $existing, $parts ), 'is_array' );
+
+	foreach ( fernlight_wizard_variation_files() as $file ) {
+		$raw = wp_json_file_decode( $file, array( 'associative' => true ) );
+		if ( ! is_array( $raw ) ) {
+			continue;
+		}
+		$raw     = array_intersect_key( $raw, $parts );
+		$palette = $raw['settings']['color']['palette'] ?? array();
+		$saved   = $result['settings']['color']['palette'] ?? array();
+		// Version 1.3.13 and older saved the style's palette without an origin.
+		foreach ( array( $raw, fernlight_variation_with_preset_origins( $raw ) ) as $previous ) {
+			$previous_palette = $previous['settings']['color']['palette'] ?? array();
+			if ( ! empty( $palette ) && ( $saved == $previous_palette || ( isset( $previous_palette['theme'], $saved['theme'] ) && $saved['theme'] == $previous_palette['theme'] ) ) ) { // phpcs:ignore Universal.Operators.StrictComparisons.LooseEqual -- Key order may differ after a save.
+				$result = fernlight_remove_variation_values( $result, $previous );
+				break 2;
+			}
+		}
+	}
+
+	// Colors still listed without an origin are the owner's own.
+	$own = $result['settings']['color']['palette'] ?? array();
+	if ( ! empty( $own ) && wp_is_numeric_array( $own ) ) {
+		$result['settings']['color']['palette'] = array( 'custom' => $own );
+	}
+
+	if ( empty( $variation ) ) {
+		unset( $result['settings']['color']['palette']['theme'] );
+	}
+
+	$result = fernlight_merge_variation_values( $result, array_intersect_key( fernlight_variation_with_preset_origins( $variation ), $parts ) );
+
+	return array(
+		'settings' => $result['settings'] ?? array(),
+		'styles'   => $result['styles'] ?? array(),
+	);
+}
+
+/**
  * Write a variation's settings/styles directly into the wp_global_styles
  * post content, bypassing the REST controller's dispatch/permission stack.
  *
@@ -342,12 +514,12 @@ add_action( 'admin_init', 'fernlight_maybe_cleanup_global_styles' );
  * `/wp/v2/global-styles/{id}` route beyond the base `edit_theme_options`
  * capability this handler already checked, which can make
  * `rest_do_request()` fail even though the underlying write is perfectly
- * legitimate. This fallback performs the same merge the REST controller
- * would, via `wp_update_post()`, so applying a variation doesn't depend on
- * how a given host's REST layer behaves.
+ * legitimate. This fallback saves the same merged values with
+ * `wp_update_post()`, so applying a variation doesn't depend on how a given
+ * host's REST layer behaves.
  *
  * @param int   $global_styles_id Editable global styles post ID.
- * @param array $variation        Decoded variation file (settings/styles).
+ * @param array $variation        Merged values from fernlight_merge_variation().
  * @return true|WP_Error True on success, WP_Error on failure.
  */
 function fernlight_apply_variation_directly( $global_styles_id, $variation ) {
@@ -369,7 +541,7 @@ function fernlight_apply_variation_directly( $global_styles_id, $variation ) {
 	$updated = wp_update_post(
 		array(
 			'ID'           => $global_styles_id,
-			'post_content' => wp_json_encode( $existing ),
+			'post_content' => wp_slash( wp_json_encode( $existing ) ),
 			'post_status'  => 'publish',
 		),
 		true
@@ -387,22 +559,19 @@ function fernlight_ajax_apply_variation() {
 		wp_send_json_error( array( 'message' => __( 'Forbidden', 'fernlight-companion' ) ) );
 	}
 
-	$slug           = isset( $_POST['variation'] ) ? sanitize_key( wp_unslash( $_POST['variation'] ) ) : '';
-	$variation_file = '';
+	$slug = isset( $_POST['variation'] ) ? sanitize_key( wp_unslash( $_POST['variation'] ) ) : '';
 
-	$allowed_variations = function_exists( 'fernlight_style_variations' ) ? (array) fernlight_style_variations() : array();
-	if ( ! empty( $allowed_variations ) && ! in_array( $slug, $allowed_variations, true ) ) {
-		wp_send_json_error( array( 'message' => __( 'Invalid variation requested.', 'fernlight-companion' ) ) );
-	}
+	$files     = fernlight_wizard_variation_files();
+	$variation = array();
+	if ( 'default' !== $slug ) {
+		if ( ! isset( $files[ $slug ] ) ) {
+			wp_send_json_error( array( 'message' => __( 'Invalid variation requested.', 'fernlight-companion' ) ) );
+		}
 
-	$file = $slug ? get_theme_file_path( "styles/{$slug}.json" ) : '';
-	if ( '' !== $file && file_exists( $file ) ) {
-		$variation_file = $file;
-	}
-
-	$variation = $variation_file ? wp_json_file_decode( $variation_file, array( 'associative' => true ) ) : array();
-	if ( ! is_array( $variation ) ) {
-		wp_send_json_error( array( 'message' => __( 'Invalid variation file.', 'fernlight-companion' ) ) );
+		$variation = wp_json_file_decode( $files[ $slug ], array( 'associative' => true ) );
+		if ( ! is_array( $variation ) || ( empty( $variation['settings'] ) && empty( $variation['styles'] ) ) ) {
+			wp_send_json_error( array( 'message' => __( 'Invalid variation file.', 'fernlight-companion' ) ) );
+		}
 	}
 
 	// Flush first: a stale cached global-styles post ID (more likely to
@@ -423,9 +592,12 @@ function fernlight_ajax_apply_variation() {
 		);
 	}
 
+	$existing  = json_decode( (string) get_post_field( 'post_content', $global_styles_id, 'raw' ), true );
+	$variation = fernlight_merge_variation( is_array( $existing ) ? $existing : array(), $variation );
+
 	$put_request = new WP_REST_Request( 'PUT', '/wp/v2/global-styles/' . $global_styles_id );
-	$put_request->set_param( 'settings', $variation['settings'] ?? array() );
-	$put_request->set_param( 'styles', $variation['styles'] ?? array() );
+	$put_request->set_param( 'settings', $variation['settings'] );
+	$put_request->set_param( 'styles', $variation['styles'] );
 
 	$put_response = rest_do_request( $put_request );
 
@@ -448,7 +620,7 @@ function fernlight_ajax_apply_variation() {
 		wp_clean_theme_json_cache();
 	}
 
-	update_option( 'fernlight_active_variation', $slug );
+	update_option( 'fernlight_active_variation', 'default' === $slug ? '' : $slug );
 
 	wp_send_json_success();
 }

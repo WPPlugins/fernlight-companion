@@ -151,10 +151,10 @@ function fernlight_render_starter_site_panel() {
 	}
 	?>
 	<p style="max-width:640px;font-size:14px;line-height:1.7">
-		<?php esc_html_e( 'Import a ready-made starter site — home page, About, Start Here, and three sample posts — so you can see Fernlight with real content before you add your own.', 'fernlight-companion' ); ?>
+		<?php esc_html_e( 'Create a ready-made set of pages so you can see Fernlight with real layouts before you add your own content.', 'fernlight-companion' ); ?>
 	</p>
 	<?php if ( 'installed' === $starter_status ) : ?>
-		<div class="notice notice-success inline" style="margin:12px 0"><p><?php esc_html_e( 'Fernlight Writer starter site installed. Home is now set as the front page.', 'fernlight-companion' ); ?></p></div>
+		<div class="notice notice-success inline" style="margin:12px 0"><p><?php esc_html_e( 'Fernlight Writer starter site installed. Home is now set as the front page. Pages you had already published at the same addresses were left as they are.', 'fernlight-companion' ); ?></p></div>
 	<?php elseif ( 'partial' === $starter_status ) : ?>
 		<div class="notice notice-warning inline" style="margin:12px 0"><p><?php esc_html_e( 'Fernlight Writer starter site was only partially installed. Some pages already existed or could not be created.', 'fernlight-companion' ); ?></p></div>
 	<?php elseif ( 'configured' === $starter_status ) : ?>
@@ -208,10 +208,13 @@ function fernlight_ensure_starter_page( $starter_key, $page ) {
 	$title    = isset( $page['title'] ) ? $page['title'] : '';
 	$existing = fernlight_find_starter_page( $starter_key, $slug );
 
-	if ( $existing ) {
-		update_post_meta( $existing, '_fernlight_starter_site', $starter_key );
-		update_post_meta( $existing, '_fernlight_starter_slug', $slug );
+	// Keep a page the owner already published. Home is the exception: it becomes
+	// the front page, so it must be the starter's own page.
+	if ( ! $existing && empty( $page['front'] ) ) {
+		$existing = fernlight_find_published_page( $slug );
+	}
 
+	if ( $existing ) {
 		return array(
 			'id'      => (int) $existing,
 			'created' => false,
@@ -258,7 +261,7 @@ function fernlight_ensure_starter_page( $starter_key, $page ) {
 }
 
 /**
- * Find an existing starter page by metadata or slug.
+ * Find a published starter page that Companion created.
  *
  * @param string $starter_key Starter site key.
  * @param string $slug Page slug.
@@ -268,7 +271,7 @@ function fernlight_find_starter_page( $starter_key, $slug ) {
 	$pages = get_posts(
 		array(
 			'post_type'              => 'page',
-			'post_status'            => array( 'publish', 'draft', 'private' ),
+			'post_status'            => 'publish',
 			'numberposts'            => 1,
 			'meta_query'             => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query
 				array(
@@ -286,19 +289,36 @@ function fernlight_find_starter_page( $starter_key, $slug ) {
 		)
 	);
 
-	if ( ! empty( $pages ) ) {
-		return (int) $pages[0]->ID;
+	return ! empty( $pages ) ? (int) $pages[0]->ID : 0;
+}
+
+/**
+ * Find the owner's own published page at a starter page's address.
+ *
+ * Drafts, private pages and media files with the same name do not count.
+ *
+ * @param string $slug Page slug.
+ * @return int
+ */
+function fernlight_find_published_page( $slug ) {
+	if ( '' === $slug ) {
+		return 0;
 	}
 
-	if ( '' !== $slug ) {
-		$page = get_page_by_path( $slug, OBJECT, 'page' );
+	$pages = get_posts(
+		array(
+			'post_type'              => 'page',
+			'post_status'            => 'publish',
+			'post_parent'            => 0,
+			'name'                   => $slug,
+			'numberposts'            => 1,
+			'no_found_rows'          => true,
+			'update_post_meta_cache' => false,
+			'update_post_term_cache' => false,
+		)
+	);
 
-		if ( $page instanceof WP_Post ) {
-			return (int) $page->ID;
-		}
-	}
-
-	return 0;
+	return ! empty( $pages ) ? (int) $pages[0]->ID : 0;
 }
 
 /**

@@ -16,6 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 $fernlight_heading        = isset( $attributes['heading'] ) ? trim( (string) $attributes['heading'] ) : __( 'Less clutter. More clarity.', 'fernlight-companion' );
 $fernlight_intro          = isset( $attributes['intro'] ) ? trim( (string) $attributes['intro'] ) : __( 'One or two short emails a week. Practical, never preachy. Unsubscribe whenever.', 'fernlight-companion' );
 $fernlight_button_text    = isset( $attributes['buttonText'] ) ? trim( (string) $attributes['buttonText'] ) : __( 'Send it', 'fernlight-companion' );
+$fernlight_fineprint      = isset( $attributes['fineprint'] ) ? trim( (string) $attributes['fineprint'] ) : __( 'No spam. No selling your address. Unsubscribe in one click.', 'fernlight-companion' );
 $fernlight_variant        = isset( $attributes['variant'] ) && 'compact' === $attributes['variant'] ? 'compact' : 'default';
 $fernlight_form_action    = isset( $attributes['formAction'] ) ? trim( (string) $attributes['formAction'] ) : '';
 $fernlight_field_name     = isset( $attributes['emailFieldName'] ) ? preg_replace( '/[^A-Za-z0-9_\-\[\]]/', '', (string) $attributes['emailFieldName'] ) : 'email';
@@ -73,6 +74,8 @@ $fernlight_has_shortcode = '' !== $fernlight_shortcode_tag && shortcode_exists( 
 				<button class="fern-newsletter-button" type="button" disabled><?php echo esc_html( $fernlight_button_text ); ?></button>
 			</div>
 		<?php endif; ?>
-		<p class="fern-newsletter-fineprint"><?php esc_html_e( 'No spam. No selling your address. Unsubscribe in one click.', 'fernlight-companion' ); ?></p>
+		<?php if ( '' !== $fernlight_fineprint ) : ?>
+			<p class="fern-newsletter-fineprint"><?php echo esc_html( $fernlight_fineprint ); ?></p>
+		<?php endif; ?>
 	</div>
 </section>

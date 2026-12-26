@@ -137,12 +137,12 @@
   transition: background 0.15s, color 0.15s;
 }
 
-.fern-loadmore-btn:hover:not(:disabled) {
+.fern-loadmore-btn:hover:not([aria-disabled="true"]) {
   background: var(--wp--preset--color--deep, #2c4a5a);
   color: #fff;
 }
 
-.fern-loadmore-btn:disabled {
+.fern-loadmore-btn[aria-disabled="true"] {
   opacity: 0.5;
   cursor: default;
 }
@@ -209,7 +209,7 @@
     border-color: #fff;
   }
 
-  body:not(.fernlight-force-light) .fern-loadmore-btn:hover:not(:disabled) {
+  body:not(.fernlight-force-light) .fern-loadmore-btn:hover:not([aria-disabled="true"]) {
     background: #fff;
     color: var(--wp--preset--color--deep, #2c4a5a);
   }

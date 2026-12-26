@@ -1,5 +1,17 @@
 Fernlight Companion — complete changelog
 
+= 1.3.14 =
+* Keep Newsletter and Tabs text readable inside Fernlight 1.3's Surface, Accent and Inverted section styles.
+* Keep custom CSS, fonts and other style edits when you switch styles in Theme Variations; list the active theme's own styles and add Theme default.
+* Skip Companion's previous and next links when the post template already has them. Add settings for post links, related posts and the reading progress bar.
+* Starter content no longer reuses drafts, private pages or media files that share a page's address, and leaves pages you published unchanged.
+* Instant search shows special characters correctly, works on cached pages and works without pretty permalinks.
+* Load more keeps keyboard focus on the button and announces new posts to screen readers.
+* Hide the Header behavior settings when the active theme does not use them.
+* Fix the pattern list tool for AI clients on WordPress 7.2.
+* Newsletter small print can be edited or removed. Correct the Leaf icon, the callout text on posts without a category, and the blog grid date contrast.
+* Tested with WordPress 7.2.
+
 = 1.3.13 =
 * Simplify the blog category query while preserving filter buttons, color order and post pagination.
 * Restrict site-wide content analytics to users with manage_options across REST, Abilities, MCP and direct report calls.

@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Fernlight Companion 1.3.13\n"
+"Project-Id-Version: Fernlight Companion 1.3.14\n"
 "Report-Msgid-Bugs-To: https://fernlighttheme.com/support\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-12T21:48:03+00:00\n"
+"POT-Creation-Date: 2026-12-26T02:05:02+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: fernlight-companion\n"
@@ -106,75 +106,75 @@ msgstr ""
 msgid "Starter content"
 msgstr ""
 
-#: inc/admin-page.php:160
+#: inc/admin-page.php:163
 msgid "Edit the site"
 msgstr ""
 
-#: inc/admin-page.php:161
+#: inc/admin-page.php:164
 msgid "Use WordPress core tools to edit templates, navigation, styles, and patterns."
 msgstr ""
 
-#: inc/admin-page.php:162
+#: inc/admin-page.php:165
 msgid "Open Site Editor"
 msgstr ""
 
-#: inc/admin-page.php:165
+#: inc/admin-page.php:168
 msgid "Build a starting point"
 msgstr ""
 
-#: inc/admin-page.php:166
+#: inc/admin-page.php:169
 msgid "Create a small set of editable pages from Fernlight patterns."
 msgstr ""
 
-#: inc/admin-page.php:167
+#: inc/admin-page.php:170
 msgid "Open Starter Content"
 msgstr ""
 
-#: inc/admin-page.php:170
+#: inc/admin-page.php:173
 msgid "Inspect the site"
 msgstr ""
 
-#: inc/admin-page.php:171
+#: inc/admin-page.php:174
 msgid "Review local performance checks or open the read-only AI site intelligence report."
 msgstr ""
 
-#: inc/admin-page.php:172
+#: inc/admin-page.php:175
 msgid "View diagnostics"
 msgstr ""
 
-#: inc/admin-page.php:173
+#: inc/admin-page.php:176
 msgid "View Site Context"
 msgstr ""
 
-#: inc/admin-page.php:191
+#: inc/admin-page.php:194
 msgid "Header behavior"
 msgstr ""
 
-#: inc/admin-page.php:198
+#: inc/admin-page.php:201
 msgid "Pin navigation to the top while scrolling"
 msgstr ""
 
-#: inc/admin-page.php:202
+#: inc/admin-page.php:205
 msgid "Submenu alignment"
 msgstr ""
 
-#: inc/admin-page.php:204
+#: inc/admin-page.php:207
 msgid "Left"
 msgstr ""
 
-#: inc/admin-page.php:205
+#: inc/admin-page.php:208
 msgid "Center"
 msgstr ""
 
-#: inc/admin-page.php:206
+#: inc/admin-page.php:209
 msgid "Right"
 msgstr ""
 
-#: inc/admin-page.php:209
+#: inc/admin-page.php:212
 msgid "Save header behavior"
 msgstr ""
 
-#: inc/admin-page.php:220
+#: inc/admin-page.php:223
 msgid "You do not have permission to manage theme settings."
 msgstr ""
 
@@ -1500,30 +1500,36 @@ msgstr ""
 msgid "Send it"
 msgstr ""
 
-#: inc/blocks/newsletter/render.php:66
-#: inc/blocks/newsletter/index.js:96
-msgid "Email address"
+#: inc/blocks/newsletter/render.php:19
+#: inc/blocks/newsletter/index.js:25
+msgid "No spam. No selling your address. Unsubscribe in one click."
 msgstr ""
 
 #: inc/blocks/newsletter/render.php:67
-#: inc/blocks/newsletter/render.php:72
+#: inc/blocks/newsletter/index.js:105
+msgid "Email address"
+msgstr ""
+
+#: inc/blocks/newsletter/render.php:68
+#: inc/blocks/newsletter/render.php:73
 msgctxt "newsletter form field placeholder"
 msgid "Email address"
 msgstr ""
 
-#: inc/blocks/newsletter/render.php:76
-#: inc/blocks/newsletter/index.js:101
-msgid "No spam. No selling your address. Unsubscribe in one click."
+#. translators: %s: link to the blog index.
+#: inc/blocks/post-callout/render.php:58
+#, php-format
+msgid "Go back to %s."
 msgstr ""
 
-#: inc/blocks/post-callout/render.php:38
-#: inc/blocks/post-callout/render.php:61
+#: inc/blocks/post-callout/render.php:59
+#: inc/blocks/post-callout/render.php:66
 #: inc/blocks/post-callout/index.js:21
 msgid "all posts"
 msgstr ""
 
 #. translators: 1: link to the current category, 2: link to the blog index.
-#: inc/blocks/post-callout/render.php:59
+#: inc/blocks/post-callout/render.php:64
 #, php-format
 msgid "Browse all %1$s or go back to %2$s."
 msgstr ""
@@ -2465,19 +2471,19 @@ msgstr ""
 msgid "Link to this section"
 msgstr ""
 
-#: inc/instant-search.php:50
+#: inc/instant-search.php:49
 msgid "No results found."
 msgstr ""
 
-#: inc/instant-search.php:51
+#: inc/instant-search.php:50
 msgid "Searching…"
 msgstr ""
 
-#: inc/instant-search.php:52
+#: inc/instant-search.php:51
 msgid "Search results"
 msgstr ""
 
-#: inc/instant-search.php:53
+#: inc/instant-search.php:52
 msgid "Search failed"
 msgstr ""
 
@@ -2491,6 +2497,12 @@ msgstr ""
 
 #: inc/load-more.php:87
 msgid "All posts loaded"
+msgstr ""
+
+#. translators: %d: number of posts just added to the list.
+#: inc/load-more.php:89
+#, php-format
+msgid "%d more posts loaded"
 msgstr ""
 
 #: inc/perf-diag.php:37
@@ -2702,15 +2714,27 @@ msgstr ""
 msgid "Object cache drop-in active"
 msgstr ""
 
-#: inc/post-extras.php:65
+#: inc/post-extras.php:19
+msgid "Show the reading progress bar"
+msgstr ""
+
+#: inc/post-extras.php:20
+msgid "Show previous and next post links"
+msgstr ""
+
+#: inc/post-extras.php:21
+msgid "Show related posts"
+msgstr ""
+
+#: inc/post-extras.php:144
 msgid "Post navigation"
 msgstr ""
 
-#: inc/post-extras.php:69
+#: inc/post-extras.php:148
 msgid "Previous"
 msgstr ""
 
-#: inc/post-extras.php:77
+#: inc/post-extras.php:156
 msgid "Next"
 msgstr ""
 
@@ -2785,11 +2809,11 @@ msgid "You do not have permission to install starter content."
 msgstr ""
 
 #: inc/starter-sites.php:154
-msgid "Import a ready-made starter site — home page, About, Start Here, and three sample posts — so you can see Fernlight with real content before you add your own."
+msgid "Create a ready-made set of pages so you can see Fernlight with real layouts before you add your own content."
 msgstr ""
 
 #: inc/starter-sites.php:157
-msgid "Fernlight Writer starter site installed. Home is now set as the front page."
+msgid "Fernlight Writer starter site installed. Home is now set as the front page. Pages you had already published at the same addresses were left as they are."
 msgstr ""
 
 #: inc/starter-sites.php:159
@@ -2860,133 +2884,121 @@ msgstr ""
 msgid "Go to Import →"
 msgstr ""
 
-#: inc/wizard-actions.php:47
+#: inc/wizard-actions.php:51
 msgid "Settings saved."
 msgstr ""
 
-#: inc/wizard-actions.php:51
+#: inc/wizard-actions.php:55
 msgid "Theme appearance options are stored as WordPress settings and apply site-wide."
 msgstr ""
 
-#: inc/wizard-actions.php:62
+#: inc/wizard-actions.php:66
 msgid "Dark mode"
 msgstr ""
 
-#: inc/wizard-actions.php:73
+#: inc/wizard-actions.php:77
 msgid "Always use the light palette"
 msgstr ""
 
-#: inc/wizard-actions.php:76
-msgid "By default, Fernlight follows the visitor's OS dark-mode preference and applies palette changes automatically. Check this box to keep the light palette active by default, while editors can still choose the Dark style variation in Appearance → Editor → Styles."
+#: inc/wizard-actions.php:80
+msgid "This is on by default. Clear the box to switch to dark colors for visitors whose device is set to dark mode. You can also choose the Dark style for everyone in Appearance → Editor → Styles."
 msgstr ""
 
-#: inc/wizard-actions.php:83
+#: inc/wizard-actions.php:87
 msgid "Pillar color source"
 msgstr ""
 
-#: inc/wizard-actions.php:92
+#: inc/wizard-actions.php:96
 msgid "Color by categories (existing behavior)"
 msgstr ""
 
-#: inc/wizard-actions.php:99
+#: inc/wizard-actions.php:103
 msgid "Color by tags (if available)"
 msgstr ""
 
-#: inc/wizard-actions.php:102
+#: inc/wizard-actions.php:106
 msgid "Choose one source for all color-class assignment across theme and Companion card surfaces."
 msgstr ""
 
-#: inc/wizard-actions.php:109
-msgid "Save Settings"
+#: inc/wizard-actions.php:113
+msgid "Single posts"
 msgstr ""
 
-#: inc/wizard-actions.php:123
-msgid "Sage (default)"
+#: inc/wizard-actions.php:117
+msgid "Extras shown on single posts"
 msgstr ""
 
 #: inc/wizard-actions.php:128
-msgid "Ink"
+msgid "Previous and next links are added only when your post template has none of its own."
 msgstr ""
 
-#: inc/wizard-actions.php:133
-msgid "Warm Sand"
+#: inc/wizard-actions.php:135
+msgid "Save Settings"
 msgstr ""
 
-#: inc/wizard-actions.php:138
-msgid "Clay"
+#: inc/wizard-actions.php:151
+msgid "Theme default"
 msgstr ""
 
-#: inc/wizard-actions.php:143
-msgid "Sky"
+#: inc/wizard-actions.php:218
+msgid "Click a swatch to apply it instantly. This calls the same WordPress global styles API as Appearance → Editor → Styles — the change is permanent and takes effect site-wide. Your custom CSS, fonts and other style edits are kept; only the colors that belong to the style change."
 msgstr ""
 
-#: inc/wizard-actions.php:148
-msgid "Dusk"
-msgstr ""
-
-#: inc/wizard-actions.php:153
-msgid "Dark"
-msgstr ""
-
-#: inc/wizard-actions.php:160
-msgid "Click a swatch to apply it instantly. This calls the same WordPress global styles API as Appearance → Editor → Styles — the change is permanent and takes effect site-wide. Use the Site Editor to fine-tune further or reset to defaults."
-msgstr ""
-
-#: inc/wizard-actions.php:175
-#: inc/wizard-actions.php:208
+#: inc/wizard-actions.php:233
+#: inc/wizard-actions.php:266
 msgid "active"
 msgstr ""
 
-#: inc/wizard-actions.php:209
+#: inc/wizard-actions.php:267
 msgid "Applying…"
 msgstr ""
 
-#: inc/wizard-actions.php:210
+#: inc/wizard-actions.php:268
 msgid "✓ Style applied. Reload the front end to see it."
 msgstr ""
 
-#: inc/wizard-actions.php:211
+#: inc/wizard-actions.php:269
 msgid "Could not apply — try Appearance → Editor → Styles instead."
 msgstr ""
 
-#: inc/wizard-actions.php:212
+#: inc/wizard-actions.php:270
 msgid "Request failed."
 msgstr ""
 
-#: inc/wizard-actions.php:304
+#: inc/wizard-actions.php:362
 msgid "Custom Styles"
 msgstr ""
 
-#: inc/wizard-actions.php:356
+#: inc/wizard-actions.php:528
 msgid "Global styles post not found."
 msgstr ""
 
-#: inc/wizard-actions.php:387
+#: inc/wizard-actions.php:559
 msgid "Forbidden"
 msgstr ""
 
-#: inc/wizard-actions.php:395
+#: inc/wizard-actions.php:568
 msgid "Invalid variation requested."
 msgstr ""
 
-#: inc/wizard-actions.php:405
+#: inc/wizard-actions.php:573
 msgid "Invalid variation file."
 msgstr ""
 
-#: inc/wizard-actions.php:420
+#: inc/wizard-actions.php:589
 msgid "Could not fetch global styles."
 msgstr ""
 
-#: inc/wizard-actions.php:421
+#: inc/wizard-actions.php:590
 msgid "No editable global styles post was found or created."
 msgstr ""
 
-#: inc/wizard-actions.php:439
+#: inc/wizard-actions.php:611
 msgid "Could not update global styles."
 msgstr ""
 
 #. translators: 1: REST API error message, 2: fallback write error message.
-#: inc/wizard-actions.php:441
+#: inc/wizard-actions.php:613
 #, php-format
 msgid "REST update failed (%1$s); direct fallback also failed (%2$s)."
 msgstr ""
@@ -3071,60 +3083,68 @@ msgstr ""
 msgid "Muted"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:38
+#: inc/blocks/newsletter/index.js:41
 msgid "Form copy"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:40
+#: inc/blocks/newsletter/index.js:43
 msgid "Heading"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:45
+#: inc/blocks/newsletter/index.js:48
 msgid "Intro paragraph"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:50
+#: inc/blocks/newsletter/index.js:53
 msgid "Button text"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:55
+#: inc/blocks/newsletter/index.js:58
+msgid "Small print"
+msgstr ""
+
+#: inc/blocks/newsletter/index.js:59
+msgid "Say only what is true for your list. Clear it to show nothing."
+msgstr ""
+
+#: inc/blocks/newsletter/index.js:64
 #: inc/blocks/post-hero/index.js:52
 msgid "Variant"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:58
+#: inc/blocks/newsletter/index.js:67
 msgid "Default (full)"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:59
+#: inc/blocks/newsletter/index.js:68
 msgid "Compact (inline)"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:64
+#: inc/blocks/newsletter/index.js:73
 msgid "Form action URL"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:65
+#: inc/blocks/newsletter/index.js:74
 msgid "Use the submission URL supplied by your email provider."
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:70
+#: inc/blocks/newsletter/index.js:79
 msgid "Email field name"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:71
+#: inc/blocks/newsletter/index.js:80
 msgid "Usually email or EMAIL. Check your provider’s form instructions."
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:76
+#: inc/blocks/newsletter/index.js:85
 msgid "Provider shortcode"
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:77
+#: inc/blocks/newsletter/index.js:86
 msgid "Optional. A newsletter plugin shortcode takes priority over the form action URL."
 msgstr ""
 
-#: inc/blocks/newsletter/index.js:88
+#: inc/blocks/newsletter/index.js:97
 msgid "Add a Form action URL or Provider shortcode in the sidebar to activate the signup form on the front end."
 msgstr ""
 

@@ -19,7 +19,7 @@
 
 			const labelFallback = __( '(category posts)', 'fernlight-companion' );
 			const backToAllText = __( 'all posts', 'fernlight-companion' );
-			const browsePrefix  = __( 'Browse all', 'fernlight-companion' );
+			const browsePrefix  = __( 'Browse all', 'fernlight-companion' ) + ' ';
 			const backSuffix   = __( 'or go back to', 'fernlight-companion' );
 			const label = ( attributes.categoryLabel || '' ).trim() || labelFallback;
 			const link  = ( attributes.categoryLink  || '' ).trim() || '#';

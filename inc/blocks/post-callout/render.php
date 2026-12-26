@@ -34,9 +34,7 @@ if ( '' === $fernlight_label || '' === $fernlight_link ) {
 	}
 }
 
-if ( '' === $fernlight_label ) {
-	$fernlight_label = __( 'all posts', 'fernlight-companion' );
-}
+$fernlight_has_label = '' !== $fernlight_label;
 if ( '' === $fernlight_link ) {
 	$fernlight_link = fernlight_posts_index_url();
 }
@@ -54,12 +52,20 @@ ob_start();
 <div class="<?php echo esc_attr( $fernlight_callout_class ); ?>">
 	<p>
 	<?php
-	printf(
-	/* translators: 1: link to the current category, 2: link to the blog index. */
-		wp_kses_post( __( 'Browse all %1$s or go back to %2$s.', 'fernlight-companion' ) ),
-		'<a href="' . esc_url( $fernlight_link ) . '">' . esc_html( $fernlight_label ) . '</a>',
-		'<a href="' . esc_url( $fernlight_posts_index_url ) . '">' . esc_html__( 'all posts', 'fernlight-companion' ) . '</a>'
-	);
+	if ( ! $fernlight_has_label ) {
+		printf(
+			/* translators: %s: link to the blog index. */
+			wp_kses_post( __( 'Go back to %s.', 'fernlight-companion' ) ),
+			'<a href="' . esc_url( $fernlight_posts_index_url ) . '">' . esc_html__( 'all posts', 'fernlight-companion' ) . '</a>'
+		);
+	} else {
+		printf(
+		/* translators: 1: link to the current category, 2: link to the blog index. */
+			wp_kses_post( __( 'Browse all %1$s or go back to %2$s.', 'fernlight-companion' ) ),
+			'<a href="' . esc_url( $fernlight_link ) . '">' . esc_html( $fernlight_label ) . '</a>',
+			'<a href="' . esc_url( $fernlight_posts_index_url ) . '">' . esc_html__( 'all posts', 'fernlight-companion' ) . '</a>'
+		);
+	}
 	?>
 	</p>
 </div>

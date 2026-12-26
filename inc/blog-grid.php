@@ -136,6 +136,8 @@ function fernlight_blog_grid_shortcode( $atts ) {
 	$base_url = fernlight_posts_index_url();
 	$base_url = apply_filters( 'fernlight_blog_grid_base_url', $base_url );
 
+	wp_enqueue_style( 'fernlight-companion-blocks', FERNLIGHT_COMPANION_URL . 'assets/css/blocks.min.css', array(), FERNLIGHT_COMPANION_VERSION );
+
 	ob_start();
 	?>
 

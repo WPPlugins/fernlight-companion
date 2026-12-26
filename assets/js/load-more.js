@@ -39,6 +39,12 @@
 		btn.dataset.nextUrl = nextLink.href;
 		block.appendChild( btn );
 
+		const status = document.createElement( 'p' );
+		status.className = 'screen-reader-text';
+		status.setAttribute( 'role', 'status' );
+		block.appendChild( status );
+		btn._fernStatus = status;
+
 		btn.addEventListener( 'click', function () {
 			loadMore( block, btn );
 		} );
@@ -48,7 +54,7 @@
 			const observer = new IntersectionObserver(
 				function ( entries ) {
 					entries.forEach( function ( entry ) {
-						if ( entry.isIntersecting && ! btn.disabled ) {
+						if ( entry.isIntersecting ) {
 							loadMore( block, btn );
 						}
 					} );
@@ -62,11 +68,12 @@
 
 	function loadMore( block, btn ) {
 		const nextUrl = btn.dataset.nextUrl;
-		if ( ! nextUrl ) {
+		if ( ! nextUrl || 'true' === btn.getAttribute( 'aria-disabled' ) ) {
 			return;
 		}
 
-		btn.disabled = true;
+		// aria-disabled keeps keyboard focus on the button; disabled would drop it.
+		btn.setAttribute( 'aria-disabled', 'true' );
 		btn.textContent = i18n.loadingText;
 
 		fetch( nextUrl )
@@ -80,7 +87,7 @@
 				const doc = new DOMParser().parseFromString( html, 'text/html' );
 
 				// Append new post cards into the existing post template list.
-				const newPosts = doc.querySelectorAll( '.wp-block-post' );
+				const newPosts = doc.querySelectorAll( '[data-fern-loadmore] .wp-block-post' );
 				const postList = block.querySelector(
 					'ul.wp-block-post-template, ol.wp-block-post-template'
 				);
@@ -94,20 +101,20 @@
 				const newNextLink = doc.querySelector( '.wp-block-query-pagination-next' );
 				if ( newNextLink ) {
 					btn.dataset.nextUrl = newNextLink.href;
-					btn.disabled = false;
+					btn.removeAttribute( 'aria-disabled' );
 					btn.textContent = i18n.loadMoreText;
+					btn._fernStatus.textContent = i18n.loadedText.replace( '%d', newPosts.length );
 				} else {
 					btn.dataset.nextUrl = '';
 					btn.textContent = i18n.noMoreText;
-					btn.disabled = true;
-					btn.setAttribute( 'aria-disabled', 'true' );
+					btn._fernStatus.textContent = i18n.noMoreText;
 					if ( btn._fernObserver ) {
 						btn._fernObserver.disconnect();
 					}
 				}
 			} )
 			.catch( function () {
-				btn.disabled = false;
+				btn.removeAttribute( 'aria-disabled' );
 				btn.textContent = i18n.loadMoreText;
 			} );
 	}

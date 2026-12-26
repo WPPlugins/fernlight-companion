@@ -39,6 +39,9 @@
       "type": "string",
       "default": "Send it"
     },
+    "fineprint": {
+      "type": "string"
+    },
     "variant": {
       "type": "string",
       "enum": [

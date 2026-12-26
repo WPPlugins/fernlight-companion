@@ -21,6 +21,9 @@
 			const intro      = attributes.intro      || '';
 			const buttonText = attributes.buttonText || __( 'Send it', 'fernlight-companion' );
 			const variant    = attributes.variant    || 'default';
+			const fineprint  = undefined === attributes.fineprint
+				? __( 'No spam. No selling your address. Unsubscribe in one click.', 'fernlight-companion' )
+				: attributes.fineprint;
 			const formAction = attributes.formAction || '';
 			const fieldName  = attributes.emailFieldName || 'email';
 			const shortcode  = attributes.formShortcode || '';
@@ -50,6 +53,12 @@
 							label: __( 'Button text', 'fernlight-companion' ),
 							value: buttonText,
 							onChange: ( v ) => setAttributes( { buttonText: v } )
+						} ),
+						el( TextControl, {
+							label: __( 'Small print', 'fernlight-companion' ),
+							help: __( 'Say only what is true for your list. Clear it to show nothing.', 'fernlight-companion' ),
+							value: fineprint,
+							onChange: ( v ) => setAttributes( { fineprint: v } )
 						} ),
 						el( SelectControl, {
 							label: __( 'Variant', 'fernlight-companion' ),
@@ -98,7 +107,7 @@
 							} ),
 							el( 'button', { type: 'button', className: 'fern-newsletter-button', disabled: true }, buttonText )
 						),
-						el( 'p', { className: 'fern-newsletter-fineprint' }, __( 'No spam. No selling your address. Unsubscribe in one click.', 'fernlight-companion' ) )
+						fineprint ? el( 'p', { className: 'fern-newsletter-fineprint' }, fineprint ) : null
 					)
 				)
 			);

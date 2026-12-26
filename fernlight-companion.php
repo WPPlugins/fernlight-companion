@@ -3,7 +3,7 @@
  * Plugin Name:       Fernlight Companion
  * Plugin URI:        https://fernlighttheme.com/companion
  * Description:       Editorial blocks, reading enhancements, and local AI site reports for Fernlight.
- * Version:           1.3.13
+ * Version:           1.3.14
  * Requires at least: 6.7
  * Requires PHP:      8.0
  * Author:            Fernlight
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 define( 'FERNLIGHT_COMPANION_FILE', __FILE__ );
-define( 'FERNLIGHT_COMPANION_VERSION', '1.3.13' );
+define( 'FERNLIGHT_COMPANION_VERSION', '1.3.14' );
 define( 'FERNLIGHT_COMPANION_DIR', plugin_dir_path( __FILE__ ) );
 define( 'FERNLIGHT_COMPANION_URL', plugin_dir_url( __FILE__ ) );
 define( 'FERNLIGHT_COMPANION_MIN_THEME_VERSION', '1.1.0' );
@@ -144,6 +144,22 @@ function fernlight_companion_enqueue_block_styles() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'fernlight_companion_enqueue_block_styles' );
+
+/**
+ * Load block presentation for Companion blocks placed in templates or parts.
+ *
+ * @param string $block_content Rendered block HTML.
+ * @param array  $block         Parsed block.
+ * @return string
+ */
+function fernlight_companion_enqueue_rendered_block_styles( $block_content, $block ) {
+	if ( ! is_admin() && '' !== trim( (string) $block_content ) && 0 === strpos( (string) ( $block['blockName'] ?? '' ), 'fernlight/' ) ) {
+		wp_enqueue_style( 'fernlight-companion-blocks', FERNLIGHT_COMPANION_URL . 'assets/css/blocks.min.css', array(), FERNLIGHT_COMPANION_VERSION );
+	}
+
+	return $block_content;
+}
+add_filter( 'render_block', 'fernlight_companion_enqueue_rendered_block_styles', 10, 2 );
 
 /**
  * Enqueue Companion feature presentation for archive switcher, load-more, and

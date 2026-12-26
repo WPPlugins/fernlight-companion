@@ -20,7 +20,7 @@ function fernlight_auto_related_grid( $content ) {
 		return $content;
 	}
 
-	if ( false !== strpos( $content, 'fern-no-related' ) ) {
+	if ( ! fernlight_show_post_extra( 'related_posts' ) || false !== strpos( $content, 'fern-no-related' ) ) {
 		return $content;
 	}
 

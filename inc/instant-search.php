@@ -46,7 +46,6 @@ function fernlight_enqueue_instant_search( $block_content, $block ) {
 		'fernInstantSearch',
 		array(
 			'restUrl'      => esc_url_raw( rest_url( 'wp/v2/posts' ) ),
-			'nonce'        => wp_create_nonce( 'wp_rest' ),
 			'noResults'    => __( 'No results found.', 'fernlight-companion' ),
 			'searching'    => __( 'Searching…', 'fernlight-companion' ),
 			'searchAria'   => __( 'Search results', 'fernlight-companion' ),

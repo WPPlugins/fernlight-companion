@@ -149,7 +149,10 @@ function fernlight_companion_render_admin_tab( $tab ) {
 		<h2><?php esc_html_e( 'Settings', 'fernlight-companion' ); ?></h2>
 		<?php
 		fernlight_render_settings_panel();
-		fernlight_companion_render_header_settings();
+		if ( function_exists( 'fernlight_is_sticky_header_enabled' ) ) {
+			// Only older Fernlight releases read these; newer ones use block styles.
+			fernlight_companion_render_header_settings();
+		}
 		fernlight_render_child_theme_panel();
 		return;
 	}

@@ -85,6 +85,8 @@ function fernlight_enqueue_loadmore() {
 			'loadMoreText' => __( 'Load more', 'fernlight-companion' ),
 			'loadingText'  => __( 'Loading…', 'fernlight-companion' ),
 			'noMoreText'   => __( 'All posts loaded', 'fernlight-companion' ),
+			/* translators: %d: number of posts just added to the list. */
+			'loadedText'   => __( '%d more posts loaded', 'fernlight-companion' ),
 		)
 	);
 }

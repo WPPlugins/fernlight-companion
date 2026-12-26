@@ -18,7 +18,7 @@ $fernlight_allowed_sizes  = array( 'sm', 'md', 'lg' );
 $fernlight_allowed_colors = array( 'inherit', 'accent', 'muted' );
 
 $fernlight_svgs = array(
-	'leaf'        => '<path d="M12 22c0 0-8-4-8-11a8 8 0 0 1 16 0c0 7-8 11-8 11z"/><path d="M12 22V11"/>',
+	'leaf'        => '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>',
 	'arrow-right' => '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
 	'star'        => '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
 	'heart'       => '<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>',
